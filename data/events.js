@@ -28,7 +28,7 @@ const EVENTS = [
   // ----- Past events (they show under "Results") -----
   {
     name: "Moth European Championship",
-    place: "",
+    place: "Spain",
     year: "2026",
     start: "",
     end: "",
@@ -36,7 +36,7 @@ const EVENTS = [
   },
   {
     name: "Moth World Championship",
-    place: "",
+    place: "Australia",
     year: "2026",
     start: "",
     end: "",
@@ -56,8 +56,8 @@ const EVENTS = [
     name: "Moth Worlds",
     place: "Hawaii",
     year: "2027",
-    start: "",
-    end: "",
+    start: "2027-08-21",
+    end: "2027-08-29",
     result: ""
   }
 ];
