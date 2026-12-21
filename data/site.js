@@ -17,5 +17,4 @@
 
 const PARTNER_EMAIL = "";
 
-const GOATCOUNTER_CODE = "<script data-goatcounter="https://charlespcullen.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>";
+const GOATCOUNTER_CODE = "charlespcullen";
