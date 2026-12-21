@@ -1288,6 +1288,9 @@ h4.shelf-title {
   }
 }
 
+.cta-email { margin-top: 20px; font-size: 0.95rem; color: rgba(255, 255, 255, 0.8); }
+.cta-email a { color: var(--copper); }
+
 /* ==========================================================
    PAGE NOT FOUND (404.html)
    ========================================================== */

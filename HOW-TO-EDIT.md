@@ -199,6 +199,14 @@ by double-clicking without Wi-Fi.
 - **Google:** `sitemap.xml` lists my pages for search engines. If I ever add a new page,
   add a line for it there too. `robots.txt` tells search engines where the sitemap is.
 
+## Site settings (`data/site.js`)
+
+- **Partner email:** once partner@charlespcullen.com works, type it between the quote marks
+  of `PARTNER_EMAIL`. The "Partner with me" button then opens an email instead of LinkedIn.
+- **Visitor stats:** once you've signed up at goatcounter.com, type your code (the first part
+  of your dashboard address) between the quote marks of `GOATCOUNTER_CODE`. Visits are only
+  counted on the live site, so double-clicking a file on your Mac won't count.
+
 ## Yellow [TO ADD] boxes
 
 Anything in a yellow box with dashes around it is information that's still missing.

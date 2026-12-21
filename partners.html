@@ -168,15 +168,15 @@
 
     <!-- ================================================================
          5. PARTNER WITH ME
-         The button goes to my LinkedIn for now. To use an email address
-         instead, put it after mailto: e.g. href="mailto:hello@example.com".
-         (Use an address you're happy to be public: this site's code is public.)
+         The button goes to my LinkedIn. Once my partner email exists, put it
+         in data/site.js (PARTNER_EMAIL) and the button switches to email by itself.
          ================================================================ -->
     <section class="section section--navy cta" id="partner-with-me">
       <div class="container">
         <h2>Interested in partnering?</h2>
         <p class="section-intro">If you'd like to back my 2027 campaign, I'd love to hear from you.</p>
-        <a class="button button--copper" href="https://www.linkedin.com/in/charlespcullen/">Partner with me</a>
+        <a class="button button--copper" href="https://www.linkedin.com/in/charlespcullen/" data-partner-contact>Partner with me</a>
+        <p class="cta-email" data-partner-email hidden></p>
       </div>
     </section>
 
@@ -244,6 +244,7 @@
   <!-- Data lists first, then the script that uses them. Keep this order. -->
   <script src="data/partners.js"></script>
   <script src="data/instagram.js"></script>
+  <script src="data/site.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

@@ -575,6 +575,36 @@
   addLinkGroup("Reading I recommend", typeof RECOMMENDED_READING !== "undefined" ? RECOMMENDED_READING : []);
   addLinkGroup("Videos I recommend", typeof RECOMMENDED_VIDEOS !== "undefined" ? RECOMMENDED_VIDEOS : []);
 
+  /* ---------- Partner email (from data/site.js) ----------
+     While PARTNER_EMAIL is "", the buttons keep their LinkedIn link. */
+
+  var partnerEmail = typeof PARTNER_EMAIL !== "undefined" ? String(PARTNER_EMAIL).trim() : "";
+  if (partnerEmail) {
+    document.querySelectorAll("[data-partner-contact]").forEach(function (button) {
+      button.href = "mailto:" + partnerEmail + "?subject=" + encodeURIComponent("Partnership");
+    });
+    document.querySelectorAll("[data-partner-email]").forEach(function (line) {
+      line.textContent = "Or write to me at ";
+      var link = el("a", "", partnerEmail);
+      link.href = "mailto:" + partnerEmail;
+      line.appendChild(link);
+      line.hidden = false;
+    });
+  }
+
+  /* ---------- Visitor stats (GoatCounter, from data/site.js) ----------
+     Privacy-friendly: no cookies, nothing personal stored. Only runs on the
+     live site (not when a file is double-clicked) and only once a code is set. */
+
+  var statsCode = typeof GOATCOUNTER_CODE !== "undefined" ? String(GOATCOUNTER_CODE).trim() : "";
+  if (statsCode && /^https?:$/.test(location.protocol) && location.hostname !== "localhost") {
+    var counter = document.createElement("script");
+    counter.async = true;
+    counter.src = "https://gc.zgo.at/count.js";
+    counter.setAttribute("data-goatcounter", "https://" + statsCode + ".goatcounter.com/count");
+    document.body.appendChild(counter);
+  }
+
   /* ---------- Links to other websites open in a new tab ----------
      Links between my own pages stay in the same tab. This also covers
      links added by the script (partner cards, Instagram posts, articles). */
