@@ -43,7 +43,7 @@ const PARTNERS = [
     website: "https://aurasportscream.ie",
     category: "Sports care",
     about: "Makers of a sports recovery heat cream.",
-    together: "",
+    together: "I use their products for recovery in training and at events, and I work with them on product feedback and development.",
     media: "",
     confirmed: true
   },
