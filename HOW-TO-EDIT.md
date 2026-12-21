@@ -187,6 +187,18 @@ If the feed ever stops working, the home page falls back to the six photos in `i
 The live feed needs an internet connection, so it may not show when you open the page
 by double-clicking without Wi-Fi.
 
+## Link previews, tab icon and Google
+
+- **Link preview:** when someone shares my site on WhatsApp, LinkedIn or iMessage, it shows
+  `images/share-preview.jpg` with the page's title and description. To change the picture,
+  replace that file with another photo exactly **1200 × 630 pixels**, keeping the same name.
+  The title and description come from the `<title>` and `description` lines at the top of each page.
+  Apps remember previews for a while, so a new picture can take a few days to show everywhere.
+- **Tab icon:** `images/favicon.png` (small) and `images/apple-touch-icon.png` (phone home screen).
+- **Page not found:** `404.html` is shown when someone visits an address that doesn't exist.
+- **Google:** `sitemap.xml` lists my pages for search engines. If I ever add a new page,
+  add a line for it there too. `robots.txt` tells search engines where the sitemap is.
+
 ## Yellow [TO ADD] boxes
 
 Anything in a yellow box with dashes around it is information that's still missing.

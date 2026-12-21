@@ -7,13 +7,13 @@ This is the new version of charlespcullen.com. The owner, Charlie, is a beginner
 - Explain things in plain English. After each change, say how to check it and what should be on screen.
 - Do one page or one section at a time, then stop and wait.
 - Never commit, push or merge. Charlie does that in GitHub Desktop.
-- Never add a CNAME file or change domain settings. The live site is in a different repo.
+- Never add, edit or delete the CNAME file, or change domain settings. This repo IS the live site at charlespcullen.com: anything Charlie pushes goes public within minutes.
 - Never put passwords, keys or private contact details in any file. This repo is public.
 
 ## How to build
 - Plain HTML, CSS and a little JavaScript. No frameworks and no build step.
 - The site must work when `index.html` is opened by double-clicking it.
-- It is tested at a GitHub Pages sub-address, so links between files must be relative (`css/style.css`, never `/css/style.css`).
+- Links between files must be relative (`css/style.css`, never `/css/style.css`), so pages still work when double-clicked. Full `https://charlespcullen.com/...` addresses are only for link-preview tags, the canonical tag and `sitemap.xml`.
 - One shared stylesheet: `css/style.css`. Keep the header and footer identical on every page.
 - Things that change often live in simple lists in `data/` (events, partners, press, books), saved as `.js` files loaded with a normal script tag. Do not use fetch for them, because that fails when a page is opened by double-clicking.
 - Design for phones first. Check at 375px wide and at 1440px wide.

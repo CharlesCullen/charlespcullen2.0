@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SITEMAP: the list of my pages for Google and other search engines. Add a line here if I ever add a new page. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://charlespcullen.com/</loc></url>
+  <url><loc>https://charlespcullen.com/about.html</loc></url>
+  <url><loc>https://charlespcullen.com/partners.html</loc></url>
+  <url><loc>https://charlespcullen.com/media.html</loc></url>
+  <url><loc>https://charlespcullen.com/blog.html</loc></url>
+</urlset>

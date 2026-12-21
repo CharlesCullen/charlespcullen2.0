@@ -1,0 +1,5 @@
+# Tells search engines they're welcome to read every page, and where my sitemap is.
+User-agent: *
+Allow: /
+
+Sitemap: https://charlespcullen.com/sitemap.xml
