@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- TAB TITLE AND GOOGLE DESCRIPTION: the title shows in the browser tab, the description in Google results. -->
+  <title>About | Charles P. Cullen</title>
+  <meta name="description" content="My story: from my first time on the water to racing a Bieker Moth, studying engineering at Trinity and founding ParkTurtle.">
+
+  <!-- Fonts (Playfair Display for headings, Inter for everything else). Needs an internet connection. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="has-hero">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================================================================
+       HEADER (copy this block unchanged onto every page)
+       See-through over the top photo, turns solid when you scroll.
+       ================================================================ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- LOGO: the CC logo file is images/logo-cc.png. To show only the logo, delete the <span> with your name. -->
+      <a class="logo" href="index.html">
+        <img class="logo-mark" src="images/logo-cc.png" alt="" width="300" height="201">
+        <span>Charles P. Cullen</span>
+      </a>
+
+      <button class="menu-button" id="menu-button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-button-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <!-- MENU LINKS: the order is Home, About, Partners, Media, Blog. -->
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="partners.html">Partners</a>
+        <a href="media.html">Media</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================================================================
+         1. TOP PHOTO
+         To swap the photo, change the file name in src="..." and the
+         alt="..." description. You can also change the two lines of text.
+         ================================================================ -->
+    <section class="hero hero--page">
+      <img class="hero-photo" src="images/about-hero-moth.jpg"
+           alt="A Moth foiling fast across the water, another Moth behind">
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow--light">The story so far</p>
+        <h1 class="hero-title">About me</h1>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         2. MY STORY
+         A photo next to a few short paragraphs. Change the heading and
+         paragraphs below. Each <p>...</p> is one paragraph.
+         ================================================================ -->
+    <section class="section section--light" id="story">
+      <div class="container intro">
+        <img class="intro-photo" src="images/about-story-portrait.jpg"
+             alt="Me in a white cap, writing notes in the boat park">
+
+        <div class="intro-text">
+          <p class="eyebrow">Background</p>
+          <h2>How I got here</h2>
+
+          <p>I'm Charlie Cullen, a sailor from Dublin. These days I'm a full-time Moth sailor, racing a Bieker Moth: a foiling dinghy that flies above the water on underwater wings.</p>
+
+          <p>I learned to sail on the Sea Squirts summer courses at the National Yacht Club in Dún Laoghaire. When I was about 11, a national championship came to our club and I was encouraged to enter. I hadn't a clue what was going on, but I loved it. A year later I was leading the Optimist national trials after day one, and I've been hooked ever since.</p>
+
+          <p>Off the water, I studied Mechanical Engineering with Management at Trinity College Dublin, and I founded <a href="https://parkturtle.com/">ParkTurtle</a>, an online platform that helps yacht clubs and marinas manage boat parking and payments.</p>
+
+          <p>When I'm not sailing or building, I write poetry.</p>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         3. TIMELINE (the past)
+         Each milestone is one <li class="milestone"> ... </li> block.
+         - To add one: copy a whole block and change the year, title, text
+           and photo. Keep them in date order, oldest first.
+         - To remove one: delete its whole block.
+         - No photo for a milestone? Delete its <img ...> line.
+         The line down the middle fills in as the reader scrolls, and each
+         milestone fades in. That happens by itself.
+         ================================================================ -->
+    <section class="section section--warm" id="timeline">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Milestones</p>
+          <h2>The journey so far</h2>
+        </div>
+
+        <div class="journey" id="journey">
+          <div class="journey-line" aria-hidden="true"><div class="journey-fill" id="journey-fill"></div></div>
+
+          <ol class="milestones">
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <h3>First time on the water</h3>
+                <p>I learned to sail on the Sea Squirts summer courses at the National Yacht Club in Dún Laoghaire.</p>
+                <img src="images/about-timeline-first-time-on-the-water.jpg" alt="Me as a small boy in an orange lifejacket on a boat" loading="lazy">
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <p class="milestone-year">About age 11</p>
+                <h3>My first regatta</h3>
+                <p>A national championship came to our club and I was encouraged to enter. I hadn't a clue what was going on, but I loved it, so I kept going and sailed through the winter.</p>
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <p class="milestone-year">The next year</p>
+                <h3>Hooked at the Optimist trials</h3>
+                <p>I qualified for the Optimist national trials with no expectations, won two races on the first day and led the championship after day one. That's when I got hooked.</p>
+                <img src="images/about-timeline-optimist-trials.jpg" alt="Me racing an Optimist, smiling, in a black hat" loading="lazy">
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <h3>Racing for Ireland</h3>
+                <p>I represented Ireland at the Optimist European Championships and the Optimist World Championships.</p>
+                <img src="images/about-timeline-optimist.jpg" alt="Me in an Ireland team bib at an Optimist regatta, boats behind me" loading="lazy">
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <h3>Laser 4.7, 29er and 49er</h3>
+                <p>After the Optimist I moved into the Laser 4.7, then the 29er, and spent some time in the 49er. I also captained the Blackrock College sailing team.</p>
+                <img src="images/about-timeline-laser.jpg" alt="Me racing a Laser in grey, choppy water" loading="lazy">
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <p class="milestone-year">2018</p>
+                <h3>Into foiling with the WASZP</h3>
+                <p>My first foiling boat. I won the first of six Irish WASZP national titles (2018 to 2024).</p>
+                <img src="images/about-timeline-waszp.jpg" alt="Me foiling a WASZP through spray" loading="lazy">
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <p class="milestone-year">2020</p>
+                <h3>Founded ParkTurtle</h3>
+                <p>An online platform that helps yacht clubs and marinas manage boat parking and payments.</p>
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <p class="milestone-year">2021–2022</p>
+                <h3>WASZP titles</h3>
+                <p>WASZP Slalom European Champion in 2021, U21 World and European Champion in 2021 and 2022, and top 10 at the WASZP Worlds and Europeans.</p>
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <p class="milestone-year">2022–2023</p>
+                <h3>Emerald Challenge and SailGP</h3>
+                <p>I led Emerald Challenge, Ireland's bid for the Youth and Women's America's Cup, raising €750,000 in sponsorship. I also interned with the GBR SailGP team in Season 3, working with the shore team, coaches and analysts.</p>
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <p class="milestone-year">2024</p>
+                <h3>Coaching in California</h3>
+                <p>I headed the high-performance race programme at Long Beach Yacht Club. My sailors won US national titles and finished top 15 at the 29er World Championships.</p>
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <p class="milestone-year">2025</p>
+                <h3>Graduated from Trinity</h3>
+                <p>Mechanical Engineering with Management at Trinity College Dublin, with first-class honours. The same year, we won the Irish university intervarsity team racing championship.</p>
+                <img src="images/about-timeline-trinity-graduation.jpg" alt="Me in my graduation cap and gown in front of the Campanile at Trinity College Dublin" loading="lazy">
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <p class="milestone-year">2025</p>
+                <h3>All in on the Moth</h3>
+                <p>Since graduating, sailing has been my focus.</p>
+                <img src="images/about-timeline-moth.jpg" alt="Two Moths foiling side by side" loading="lazy">
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <p class="milestone-year">2026</p>
+                <h3>4th at the Europeans, 13th at the Worlds</h3>
+                <p>I finished 4th at the Moth European Championship and 13th at the Moth World Championship.</p>
+              </div>
+            </li>
+
+            <!-- Milestone -->
+            <li class="milestone">
+              <div class="milestone-card">
+                <p class="milestone-year">Now</p>
+                <h3>Full-time Moth sailor</h3>
+                <p>And now I'm here: racing a Bieker Moth full time, and sharing the engineering and science behind it online.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+
+        <!-- ==============================================================
+             3b. WHERE I'M GOING (the future)
+             Your upcoming events appear here by themselves, from
+             data/events.js. To add a longer-term goal below them, add a block
+             like this inside the list:
+             <li class="milestone milestone--future"><div class="milestone-card">
+               <p class="milestone-year">Goal</p><h3>Your goal</h3><p>Why it matters</p>
+             </div></li>
+             ============================================================== -->
+        <div class="journey journey--future" id="journey-future">
+          <div class="future-head">
+            <p class="eyebrow">Next</p>
+            <h2>Where I'm going</h2>
+          </div>
+
+          <div class="journey-line" aria-hidden="true"></div>
+
+          <ol class="milestones" id="future-list">
+            <!-- The website adds your upcoming events here. -->
+          </ol>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         4. WHAT IS A MOTH?
+         A simple explanation for people who don't sail.
+         Change the photo, the heading or any of the three points below.
+         ================================================================ -->
+    <section class="section section--navy" id="moth">
+      <div class="container moth">
+        <div class="moth-text">
+          <p class="eyebrow eyebrow--copper">The boat</p>
+          <h2>What is a Moth?</h2>
+          <p class="moth-lead">A Moth is a tiny single-handed racing dinghy that flies. Here's how, in three steps.</p>
+
+          <ol class="moth-points">
+            <li>
+              <span class="moth-number" aria-hidden="true">01</span>
+              <div>
+                <h3>It's small</h3>
+                <p>About 3.4 metres long, with one sail and room for one person: me.</p>
+              </div>
+            </li>
+            <li>
+              <span class="moth-number" aria-hidden="true">02</span>
+              <div>
+                <h3>It has wings underwater</h3>
+                <p>Underwater wings called foils, on the centreboard and the rudder, lift the whole hull out of the water once the boat is going fast enough.</p>
+              </div>
+            </li>
+            <li>
+              <span class="moth-number" aria-hidden="true">03</span>
+              <div>
+                <h3>It flies itself level</h3>
+                <p>A thin rod at the front, called the wand, skims the surface and adjusts the main foil, so the boat holds a steady height above the water.</p>
+              </div>
+            </li>
+          </ol>
+
+          <p class="moth-note">Mine is a Bieker Moth, designed by Paul Bieker.</p>
+        </div>
+
+        <img class="moth-photo" src="images/about-what-is-a-moth.jpg"
+             alt="A Moth flying over blue water, its foils visible under the hull" loading="lazy">
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         5. SAILING, ENGINEERING, ENTREPRENEURSHIP
+         Three blocks, each with a picture and a short paragraph.
+         Change the photo (src and alt), the heading or the text.
+         ================================================================ -->
+    <section class="section section--light" id="pillars">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Three sides of me</p>
+          <h2>Sailing. Engineering. Entrepreneurship.</h2>
+        </div>
+
+        <!-- Sailing -->
+        <div class="pillar">
+          <img class="pillar-photo" src="images/about-pillar-sailing.jpg"
+               alt="A fleet of Moths foiling together near the shore" loading="lazy">
+          <div class="pillar-text">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3v15"/><path d="M12 4l7 12h-7"/><path d="M3 19c3 2 6 2 9 0s6-2 9 0"/></svg>
+            </span>
+            <h3>Sailing</h3>
+            <p>I race a Bieker Moth full time. In 2026 I finished 4th at the Moth European Championship and 13th at the Moth Worlds, and in 2027 I'm heading to the Moth Europeans and the Moth Worlds in Hawaii.</p>
+            <p>Before the Moth I raced the WASZP: six Irish national titles between 2018 and 2024, the 2021 WASZP Slalom European title, and the U21 World and European titles in 2021 and 2022.</p>
+          </div>
+        </div>
+
+        <!-- Engineering -->
+        <div class="pillar pillar--flip">
+          <img class="pillar-photo" src="images/about-pillar-engineering.jpg"
+               alt="Me working on a Moth sail at the dock" loading="lazy">
+          <div class="pillar-text">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </span>
+            <h3>Engineering</h3>
+            <p>I studied Mechanical Engineering with Management at Trinity College Dublin alongside my sailing, and graduated in 2025 with first-class honours.</p>
+            <p>It's been incredibly valuable to me, mostly for the way of thinking: the design thinking process, working from first principles, and using that thinking every day, on and off the water.</p>
+            <p>Along the way, my team's cycling safety device, Navigaid, was a finalist in the Transport for Ireland Engineering Design Awards 2022, and with SailGP I analysed telemetry data to help sailors improve.</p>
+          </div>
+        </div>
+
+        <!-- Entrepreneurship -->
+        <div class="pillar">
+          <a class="pillar-photo pillar-logo" href="https://parkturtle.com/">
+            <img src="images/partner-parkturtle.png" alt="ParkTurtle logo" loading="lazy">
+          </a>
+          <div class="pillar-text">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </span>
+            <h3>Entrepreneurship</h3>
+            <p>Alongside my studies, I started <a href="https://parkturtle.com/">ParkTurtle</a> in 2020. It helps yacht clubs and marinas manage boat parking and payments, and now has clients in five countries.</p>
+            <p>I took it through LaunchBox, Trinity's student accelerator, as the youngest participant, and we finished third. I also became the youngest-ever winner of Trinity's Dragons' Den. I learned a huge amount and met some great people along the way.</p>
+            <p>In 2022–2023 I led Emerald Challenge, Ireland's bid for the Youth and Women's America's Cup, and raised €750,000 in sponsorship.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================================================================
+       FOOTER (copy this block unchanged onto every page)
+       Social links are under "Connect".
+       ================================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-about">
+        <p class="footer-name">Charles P. Cullen</p>
+        <p>Sailor. Engineer. Entrepreneur.</p>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Navigate</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Connect</p>
+        <ul class="social-links">
+          <li><a href="https://www.instagram.com/charlespcullen/" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a></li>
+          <li><a href="https://www.linkedin.com/in/charlespcullen/" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a></li>
+          <li><a href="https://www.facebook.com/charlespcullen/" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a></li>
+          <li><a href="https://substack.com/@charlespcullen" aria-label="Substack">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16M4 7.5h16M4 12h16v9l-8-4.5L4 21z"/></svg>
+          </a></li>
+          <li><a href="https://x.com/charlespcullen" aria-label="X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.5L20 20h-4.5z"/><path d="M20 4l-6.6 7.3M4 20l6.6-7.3"/></svg>
+          </a></li>
+          <li><a href="https://www.strava.com/athletes/27634869" aria-label="Strava">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 20 10 7 16 20"/><polyline points="13 20 17 12 21 20"/></svg>
+          </a></li>
+          <li><a href="https://github.com/CharlesCullen" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a></li>
+        </ul>
+        <!-- To add another channel, copy one <li>...</li> block above
+             and change the link and the aria-label name. -->
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Charles P. Cullen</p>
+    </div>
+  </footer>
+
+
+  <!-- Data lists first, then the script that uses them. Keep this order. -->
+  <script src="data/events.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

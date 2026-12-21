@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- TAB TITLE AND GOOGLE DESCRIPTION: the title shows in the browser tab, the description in Google results. -->
+  <title>Partners | Charles P. Cullen</title>
+  <meta name="description" content="The companies that back my Moth campaign, and why you might want to join them.">
+
+  <!-- Fonts (Playfair Display for headings, Inter for everything else). Needs an internet connection. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="has-hero">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================================================================
+       HEADER (copy this block unchanged onto every page)
+       See-through over the top photo, turns solid when you scroll.
+       ================================================================ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- LOGO: the CC logo file is images/logo-cc.png. To show only the logo, delete the <span> with your name. -->
+      <a class="logo" href="index.html">
+        <img class="logo-mark" src="images/logo-cc.png" alt="" width="300" height="201">
+        <span>Charles P. Cullen</span>
+      </a>
+
+      <button class="menu-button" id="menu-button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-button-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <!-- MENU LINKS: the order is Home, About, Partners, Media, Blog. -->
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="partners.html" aria-current="page">Partners</a>
+        <a href="media.html">Media</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================================================================
+         1. TOP PHOTO
+         To swap the photo, change the file name in src="..." and the
+         alt="..." description.
+         ================================================================ -->
+    <section class="hero hero--page">
+      <img class="hero-photo" src="images/partners-hero-moth.jpg"
+           alt="Me foiling my Moth, with the Gill Opticians logo on the sail">
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow--light">Collaborations</p>
+        <h1 class="hero-title">Partners</h1>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         2. SHORT INTRODUCTION
+         Change the heading and the sentence below.
+         ================================================================ -->
+    <section class="section section--light section--tight">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Working together</p>
+          <h2>The companies behind my sailing</h2>
+          <p class="section-intro">These are the companies that back my Moth campaign, and what we do together.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         3. PARTNER CARDS
+         Filled in automatically from data/partners.js. Edit that file to
+         change a partner's logo, text, website or video.
+         ================================================================ -->
+    <section class="section section--warm">
+      <div class="container">
+        <div class="partner-list" id="partner-list">
+          <!-- The website fills this in. -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         4. WHY PARTNER WITH ME
+         The numbers: only use real ones. The Instagram number fills in by
+         itself once data/instagram.js is set up.
+         The four cards below the numbers describe what a partner gets.
+         ================================================================ -->
+    <section class="section section--light" id="why-partner">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Why partner with me</p>
+          <h2>What you get</h2>
+        </div>
+
+        <!-- Numbers -->
+        <ul class="stats">
+          <li class="stat">
+            <span class="stat-number">500K+</span>
+            <span class="stat-label">views on my apparent wind video</span>
+          </li>
+          <li class="stat" data-instagram-stat hidden>
+            <!-- Hidden until data/instagram.js has your feed link, then it
+                 shows your live follower count by itself. -->
+            <span class="stat-number" data-instagram-followers></span>
+            <span class="stat-label">Instagram followers</span>
+          </li>
+          <li class="stat">
+            <span class="stat-number">2</span>
+            <span class="stat-label">championships in 2027: the Moth Europeans and the Moth Worlds in Hawaii</span>
+          </li>
+        </ul>
+
+        <!-- What a partner gets -->
+        <div class="benefits">
+          <div class="benefit">
+            <h3>Your brand on the water</h3>
+            <p>Your logo on my sail and kit at Irish and international Moth events, including the 2027 Europeans and Worlds.</p>
+          </div>
+          <div class="benefit">
+            <h3>Content people watch</h3>
+            <p>I make videos about the engineering and science behind sailing. My video explaining apparent wind passed 500,000 views.</p>
+          </div>
+          <div class="benefit">
+            <h3>Honest product testing</h3>
+            <p>I push equipment and apparel hard on the water and give detailed feedback, as I do with North Sails and Gill Opticians.</p>
+          </div>
+          <div class="benefit">
+            <h3>An engineer's eye</h3>
+            <p>I'm a first-class honours mechanical engineer with SailGP experience, so I can help you test and improve your products.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         5. PARTNER WITH ME
+         The button goes to my LinkedIn for now. To use an email address
+         instead, put it after mailto: e.g. href="mailto:hello@example.com".
+         (Use an address you're happy to be public: this site's code is public.)
+         ================================================================ -->
+    <section class="section section--navy cta" id="partner-with-me">
+      <div class="container">
+        <h2>Interested in partnering?</h2>
+        <p class="section-intro">If you'd like to back my 2027 campaign, I'd love to hear from you.</p>
+        <a class="button button--copper" href="https://www.linkedin.com/in/charlespcullen/">Partner with me</a>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================================================================
+       FOOTER (copy this block unchanged onto every page)
+       Social links are under "Connect".
+       ================================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-about">
+        <p class="footer-name">Charles P. Cullen</p>
+        <p>Sailor. Engineer. Entrepreneur.</p>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Navigate</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Connect</p>
+        <ul class="social-links">
+          <li><a href="https://www.instagram.com/charlespcullen/" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a></li>
+          <li><a href="https://www.linkedin.com/in/charlespcullen/" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a></li>
+          <li><a href="https://www.facebook.com/charlespcullen/" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a></li>
+          <li><a href="https://substack.com/@charlespcullen" aria-label="Substack">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16M4 7.5h16M4 12h16v9l-8-4.5L4 21z"/></svg>
+          </a></li>
+          <li><a href="https://x.com/charlespcullen" aria-label="X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.5L20 20h-4.5z"/><path d="M20 4l-6.6 7.3M4 20l6.6-7.3"/></svg>
+          </a></li>
+          <li><a href="https://www.strava.com/athletes/27634869" aria-label="Strava">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 20 10 7 16 20"/><polyline points="13 20 17 12 21 20"/></svg>
+          </a></li>
+          <li><a href="https://github.com/CharlesCullen" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a></li>
+        </ul>
+        <!-- To add another channel, copy one <li>...</li> block above
+             and change the link and the aria-label name. -->
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Charles P. Cullen</p>
+    </div>
+  </footer>
+
+
+  <!-- Data lists first, then the script that uses them. Keep this order. -->
+  <script src="data/partners.js"></script>
+  <script src="data/instagram.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

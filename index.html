@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- TAB TITLE AND GOOGLE DESCRIPTION: the title shows in the browser tab, the description in Google results. -->
+  <title>Charles P. Cullen | Sailor. Engineer. Entrepreneur.</title>
+  <meta name="description" content="I'm Charles P. Cullen: an Irish foiling sailor racing a Bieker Moth, an engineer and the founder of ParkTurtle.">
+
+  <!-- Fonts (Playfair Display for headings, Inter for everything else). Needs an internet connection. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="has-hero">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================================================================
+       HEADER (copy this block unchanged onto every page)
+       See-through over the top photo, turns solid when you scroll.
+       ================================================================ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- LOGO: the CC logo file is images/logo-cc.png. To show only the logo, delete the <span> with your name. -->
+      <a class="logo" href="index.html">
+        <img class="logo-mark" src="images/logo-cc.png" alt="" width="300" height="201">
+        <span>Charles P. Cullen</span>
+      </a>
+
+      <button class="menu-button" id="menu-button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-button-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <!-- MENU LINKS: the order is Home, About, Partners, Media, Blog. -->
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="partners.html">Partners</a>
+        <a href="media.html">Media</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================================================================
+         1. TOP PHOTO (HERO)
+         To swap the photo: put your photo in the images folder and change
+         the file name in src="..." below. Also update the alt="..." text
+         so it describes your photo.
+         ================================================================ -->
+    <section class="hero">
+      <img class="hero-photo" src="images/home-hero-moth-foiling.jpg"
+           alt="Me foiling my Moth past an orange turning mark, spray flying">
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <!-- Small line above the name -->
+        <p class="eyebrow eyebrow--light">Sailor. Engineer. Entrepreneur.</p>
+
+        <!-- Your name -->
+        <h1 class="hero-title">Charles P. Cullen</h1>
+
+        <!-- ONE-SENTENCE BIO (switched off for now).
+             To show it, move the hero-text line below so it sits after
+             the end of this comment, or write your own.
+             Ideas:
+             - I fly a foiling Moth above the water, build tools for yacht clubs at ParkTurtle, and write poetry when the wind drops.
+             - Irish, happiest a foot above the water, and usually building something when I'm not.
+             - I race a Bieker Moth, I build ParkTurtle, and I write poems about both.
+
+        <p class="hero-text">I fly a foiling Moth above the water, build tools for yacht clubs at ParkTurtle, and write poetry when the wind drops.</p>
+        -->
+
+        <!-- The two buttons -->
+        <div class="hero-buttons">
+          <a class="button button--copper" href="#next-event">See what's next</a>
+          <a class="button button--outline-light" href="partners.html#partner-with-me">Partner with me</a>
+        </div>
+      </div>
+
+      <a class="hero-explore" href="#next-event">
+        Explore
+        <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+    </section>
+
+
+    <!-- ================================================================
+         2. NEXT EVENT
+         Filled in automatically from data/events.js.
+         Do not type events here: edit data/events.js instead.
+         ================================================================ -->
+    <section class="section section--light" id="next-event">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Next up</p>
+          <h2>Next event</h2>
+        </div>
+
+        <div class="next-event" id="next-event-card">
+          <!-- The website fills this box in. -->
+          <p>Loading the next event…</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         3. SEASON CALENDAR AND RESULTS
+         Filled in automatically from data/events.js.
+         Once an event's end date has passed, it moves to Results by itself.
+         ================================================================ -->
+    <section class="section section--warm" id="calendar">
+      <div class="container container--narrow">
+        <div class="section-head">
+          <p class="eyebrow">The season</p>
+          <h2>Season calendar</h2>
+        </div>
+
+        <ol class="timeline" id="event-timeline">
+          <!-- The website fills this list in. -->
+        </ol>
+
+        <div class="results" id="results-block">
+          <h3 class="results-title">Results</h3>
+          <ul class="results-list" id="results-list">
+            <!-- The website fills this list in. -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         4. SHORT INTRODUCTION
+         Change the photo file name in src="...", the heading and the
+         two paragraphs of text below.
+         ================================================================ -->
+    <section class="section section--light" id="intro">
+      <div class="container intro">
+        <img class="intro-photo" src="images/home-intro-portrait.jpg"
+             alt="Me on the dock in a wetsuit and buoyancy vest, giving two thumbs up">
+
+        <div class="intro-text">
+          <p class="eyebrow">About me</p>
+          <h2>Flying a Moth, building a company</h2>
+
+          <p>I'm a full-time Moth sailor from Dublin. I race a Bieker Moth, a small single-handed dinghy that lifts out of the water on foils and flies above the surface. In 2026 I finished 4th at the Moth Europeans and 13th at the Moth Worlds.</p>
+
+          <p>On land, I studied Mechanical Engineering with Management at Trinity College Dublin, and I founded <a href="https://parkturtle.com/">ParkTurtle</a>, an online platform that helps yacht clubs and marinas manage boat parking and payments. I also write poetry.</p>
+
+          <a class="text-link" href="about.html">
+            Read more
+            <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         5. PARTNERS
+         The partner cards are filled in from data/partners.js.
+         You can change the heading and the sentence under it here.
+         ================================================================ -->
+    <section class="section section--warm" id="partners">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Collaborations</p>
+          <h2>Partners</h2>
+          <p class="section-intro">The companies that back me on the water.</p>
+        </div>
+
+        <ul class="partner-grid" id="partner-grid">
+          <!-- The website fills this list in. -->
+        </ul>
+
+        <p class="center">
+          <a class="text-link" href="partners.html">
+            View all partners
+            <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </p>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         6. INSTAGRAM PHOTOS
+         Once data/instagram.js has your feed link, these six squares show
+         your latest Instagram posts by themselves. Until then (or if the
+         feed can't be reached) the six photos below show instead. To swap
+         one, change the file name in src="..." and the alt="..." text.
+         ================================================================ -->
+    <section class="section section--light" id="instagram">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">@charlespcullen</p>
+          <h2>Follow my journey</h2>
+          <p class="section-intro">Photos from the water and beyond.</p>
+        </div>
+
+        <div class="photo-grid" id="instagram-grid" data-instagram-grid>
+          <a href="https://www.instagram.com/charlespcullen/"><img src="images/home-instagram-1.jpg" alt="A Moth foiling fast over blue water" loading="lazy"></a>
+          <a href="https://www.instagram.com/charlespcullen/"><img src="images/home-instagram-2.jpg" alt="Climbing onto the centreboard to right a capsized Moth" loading="lazy"></a>
+          <a href="https://www.instagram.com/charlespcullen/"><img src="images/home-instagram-3.jpg" alt="A Moth foiling past a rocky coastline" loading="lazy"></a>
+          <a href="https://www.instagram.com/charlespcullen/"><img src="images/home-instagram-4.jpg" alt="At the dock beside a Moth sail with the Vico logo" loading="lazy"></a>
+          <a href="https://www.instagram.com/charlespcullen/"><img src="images/home-instagram-5.jpg" alt="A fleet of Moths lined up on the water" loading="lazy"></a>
+          <a href="https://www.instagram.com/charlespcullen/"><img src="images/home-instagram-6.jpg" alt="Foiling a WASZP through spray" loading="lazy"></a>
+        </div>
+
+        <p class="center">
+          <a class="text-link" href="https://www.instagram.com/charlespcullen/">
+            Follow on Instagram
+            <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </p>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         7. DIVE DEEPER: links to About, Media and Blog
+         Change the heading, the sentence and each card's text here.
+         ================================================================ -->
+    <section class="section section--navy" id="more">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <h2>Dive deeper</h2>
+          <p class="section-intro">More about me, my sailing and my writing.</p>
+        </div>
+
+        <div class="link-cards">
+          <!-- Card: About -->
+          <a class="link-card" href="about.html">
+            <svg class="link-card-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <h3>About me</h3>
+            <p>Where I come from, how I got into foiling and where I'm going.</p>
+            <span class="link-card-more">Explore <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
+
+          <!-- Card: Media -->
+          <a class="link-card" href="media.html">
+            <svg class="link-card-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></svg>
+            <h3>Media &amp; press</h3>
+            <p>My Instagram, videos, articles and a press kit.</p>
+            <span class="link-card-more">Explore <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
+
+          <!-- Card: Blog -->
+          <a class="link-card" href="blog.html">
+            <svg class="link-card-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+            <h3>Blog &amp; writing</h3>
+            <p>My Substack posts, the books I'd recommend and my poetry.</p>
+            <span class="link-card-more">Explore <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================================================================
+       FOOTER (copy this block unchanged onto every page)
+       Social links are under "Connect".
+       ================================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-about">
+        <p class="footer-name">Charles P. Cullen</p>
+        <p>Sailor. Engineer. Entrepreneur.</p>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Navigate</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Connect</p>
+        <ul class="social-links">
+          <li><a href="https://www.instagram.com/charlespcullen/" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a></li>
+          <li><a href="https://www.linkedin.com/in/charlespcullen/" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a></li>
+          <li><a href="https://www.facebook.com/charlespcullen/" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a></li>
+          <li><a href="https://substack.com/@charlespcullen" aria-label="Substack">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16M4 7.5h16M4 12h16v9l-8-4.5L4 21z"/></svg>
+          </a></li>
+          <li><a href="https://x.com/charlespcullen" aria-label="X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.5L20 20h-4.5z"/><path d="M20 4l-6.6 7.3M4 20l6.6-7.3"/></svg>
+          </a></li>
+          <li><a href="https://www.strava.com/athletes/27634869" aria-label="Strava">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 20 10 7 16 20"/><polyline points="13 20 17 12 21 20"/></svg>
+          </a></li>
+          <li><a href="https://github.com/CharlesCullen" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a></li>
+        </ul>
+        <!-- To add another channel, copy one <li>...</li> block above
+             and change the link and the aria-label name. -->
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Charles P. Cullen</p>
+    </div>
+  </footer>
+
+
+  <!-- Data lists first, then the script that uses them. Keep this order. -->
+  <script src="data/events.js"></script>
+  <script src="data/partners.js"></script>
+  <script src="data/instagram.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

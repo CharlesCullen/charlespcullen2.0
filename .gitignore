@@ -1,0 +1,5 @@
+# Design drafts and notes: for building the site, not for GitHub
+design-reference/
+
+# Hidden files that macOS creates in every folder
+.DS_Store
