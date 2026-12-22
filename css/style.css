@@ -434,7 +434,7 @@ svg {
 .gallery-caption {
   position: absolute;
   left: 20px;
-  right: 90px;
+  right: 20px;
   bottom: 20px;
   z-index: 1;
   display: flex;
@@ -455,17 +455,24 @@ svg {
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.85);
 }
-.gallery-count {
-  position: absolute;
-  right: 20px;
-  bottom: 20px;
-  margin: 0;
-  z-index: 1;
-  font-size: 0.82rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  color: #fff;
+/* Captions (and the dark fade behind them) stay hidden until the mouse is
+   over the gallery, a keyboard user moves into it, or a phone user taps it. */
+.gallery-caption,
+.gallery-slide.has-caption::after {
+  opacity: 0;
+  transition: opacity 0.4s;
 }
+.gallery.show-captions .gallery-caption,
+.gallery.show-captions .gallery-slide.has-caption::after,
+.gallery:has(:focus-visible) .gallery-caption,
+.gallery:has(:focus-visible) .gallery-slide.has-caption::after {
+  opacity: 1;
+}
+@media (hover: hover) {
+  .gallery:hover .gallery-caption,
+  .gallery:hover .gallery-slide.has-caption::after { opacity: 1; }
+}
+
 .gallery-arrow {
   position: absolute;
   top: 50%;
@@ -484,7 +491,6 @@ svg {
   transition: background-color 0.2s, opacity 0.2s;
 }
 .gallery-arrow:hover { background: rgba(10, 26, 41, 0.85); }
-.gallery-arrow:disabled { opacity: 0.3; cursor: default; }
 .gallery-arrow svg {
   width: 22px; height: 22px;
   fill: none; stroke: currentColor; stroke-width: 2;
@@ -495,7 +501,6 @@ svg {
 @media (min-width: 820px) {
   .gallery-caption { left: 40px; bottom: 36px; }
   .gallery-location { font-size: 1.4rem; }
-  .gallery-count { right: 40px; bottom: 36px; }
   .gallery-arrow { width: 52px; height: 52px; }
   .gallery-arrow--prev { left: 28px; }
   .gallery-arrow--next { right: 28px; }

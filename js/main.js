@@ -492,25 +492,38 @@
 
   /* ---------- Media page: photo gallery (from data/gallery.js) ----------
      One big photo at a time. Swipe on a phone; arrows or the arrow keys on
-     a computer. Place and photographer sit in the bottom-left corner. */
+     a computer. It loops endlessly: after the last photo comes the first.
+     After 10 seconds with no mouse, key or touch activity, it moves on to
+     the next photo by itself (not if the visitor has asked their device
+     for less motion). The place and photographer show in the bottom-left
+     corner while the mouse is over the photo. */
 
   var galleryTrack = document.getElementById("gallery-track");
   var galleryPhotos = typeof GALLERY !== "undefined" ? GALLERY : [];
+  var GALLERY_WAIT = 10000;   // 10 seconds, in thousandths of a second
+
   if (galleryTrack && !galleryPhotos.length) {
     document.getElementById("gallery").hidden = true;
   }
   if (galleryTrack && galleryPhotos.length) {
+    var gallery = galleryTrack.parentNode;
     var galleryPrev = document.getElementById("gallery-prev");
     var galleryNext = document.getElementById("gallery-next");
-    var galleryCount = document.getElementById("gallery-count");
+    var galleryTotal = galleryPhotos.length;
 
-    galleryPhotos.forEach(function (photo, i) {
+    function gallerySlide(photo, i, isCopy) {
       var slide = el("figure", "gallery-slide");
-      slide.setAttribute("aria-label", "Photo " + (i + 1) + " of " + galleryPhotos.length);
       var img = el("img");
       img.src = photo.src;
-      img.alt = photo.alt || "";
-      if (i > 0) img.loading = "lazy";
+      if (i > 0 || isCopy) img.loading = "lazy";
+      if (isCopy) {
+        // A copy used only to make the loop seamless: hidden from screen readers.
+        slide.setAttribute("aria-hidden", "true");
+        img.alt = "";
+      } else {
+        slide.setAttribute("aria-label", "Photo " + (i + 1) + " of " + galleryTotal);
+        img.alt = photo.alt || "";
+      }
       slide.appendChild(img);
       if (photo.location || photo.credit) {
         var caption = el("figcaption", "gallery-caption");
@@ -519,53 +532,94 @@
         slide.appendChild(caption);
         slide.classList.add("has-caption");
       }
-      galleryTrack.appendChild(slide);
-    });
-
-    // Which photo is showing. Arrows and keys set it straight away;
-    // swiping sets it once the scroll stops.
-    var galleryCurrent = 0;
-    function galleryIndex() {
-      return Math.round(galleryTrack.scrollLeft / galleryTrack.clientWidth);
-    }
-    function galleryGo(i) {
-      i = Math.max(0, Math.min(galleryPhotos.length - 1, i));
-      galleryCurrent = i;
-      galleryShow(i);
-      galleryTrack.scrollTo({ left: i * galleryTrack.clientWidth, behavior: reduceMotion ? "auto" : "smooth" });
-    }
-    function galleryUpdate() {
-      galleryCurrent = galleryIndex();
-      galleryShow(galleryCurrent);
-    }
-    function galleryShow(i) {
-      galleryCount.textContent = (i + 1) + " / " + galleryPhotos.length;
-      galleryPrev.disabled = i === 0;
-      galleryNext.disabled = i === galleryPhotos.length - 1;
+      return slide;
     }
 
-    if (galleryPhotos.length < 2) {
+    var loops = galleryTotal > 1;
+    // For the loop, a copy of the last photo goes before the first,
+    // and a copy of the first goes after the last.
+    if (loops) galleryTrack.appendChild(gallerySlide(galleryPhotos[galleryTotal - 1], galleryTotal - 1, true));
+    galleryPhotos.forEach(function (photo, i) { galleryTrack.appendChild(gallerySlide(photo, i, false)); });
+    if (loops) galleryTrack.appendChild(gallerySlide(galleryPhotos[0], 0, true));
+
+    // Position in the strip of slides. With the copies, the real photos
+    // are at 1 to galleryTotal; 0 and galleryTotal + 1 are the copies.
+    var galleryPos = loops ? 1 : 0;
+    function galleryJump(pos) {
+      galleryPos = pos;
+      galleryTrack.scrollTo({ left: pos * galleryTrack.clientWidth, behavior: "auto" });
+    }
+    function galleryGo(pos) {
+      if (reduceMotion) {
+        // No sliding: go straight to the photo, wrapping round at the ends.
+        galleryJump(((pos - 1 + galleryTotal) % galleryTotal) + 1);
+        return;
+      }
+      galleryPos = Math.max(0, Math.min(galleryTotal + 1, pos));
+      galleryTrack.scrollTo({ left: galleryPos * galleryTrack.clientWidth, behavior: "smooth" });
+      // Backup in case the browser doesn't report when the sliding stops.
+      clearTimeout(gallerySettleTimer);
+      gallerySettleTimer = setTimeout(gallerySettle, 900);
+    }
+    var gallerySettleTimer;
+    // Once the photos stop moving: if we're on a copy, swap to the real
+    // photo it copies. They look the same, so nobody sees the jump.
+    function gallerySettle() {
+      var pos = Math.round(galleryTrack.scrollLeft / galleryTrack.clientWidth);
+      if (pos === galleryTotal + 1) pos = 1;
+      else if (pos === 0) pos = galleryTotal;
+      galleryJump(pos);
+    }
+
+    if (!loops) {
       galleryPrev.hidden = true;
       galleryNext.hidden = true;
-      galleryCount.hidden = true;
     } else {
-      galleryPrev.addEventListener("click", function () { galleryGo(galleryCurrent - 1); });
-      galleryNext.addEventListener("click", function () { galleryGo(galleryCurrent + 1); });
+      galleryJump(1);
+      galleryPrev.addEventListener("click", function () { galleryGo(galleryPos - 1); });
+      galleryNext.addEventListener("click", function () { galleryGo(galleryPos + 1); });
       galleryTrack.addEventListener("keydown", function (e) {
-        if (e.key === "ArrowLeft") { e.preventDefault(); galleryGo(galleryCurrent - 1); }
-        if (e.key === "ArrowRight") { e.preventDefault(); galleryGo(galleryCurrent + 1); }
+        if (e.key === "ArrowLeft") { e.preventDefault(); galleryGo(galleryPos - 1); }
+        if (e.key === "ArrowRight") { e.preventDefault(); galleryGo(galleryPos + 1); }
       });
-      var galleryTimer;
+      galleryTrack.addEventListener("scrollend", gallerySettle);
       galleryTrack.addEventListener("scroll", function () {
-        clearTimeout(galleryTimer);
-        galleryTimer = setTimeout(galleryUpdate, 120);
+        clearTimeout(gallerySettleTimer);
+        gallerySettleTimer = setTimeout(gallerySettle, 150);
       }, { passive: true });
       // Keep the same photo in view if the window changes size.
-      window.addEventListener("resize", function () {
-        galleryTrack.scrollTo({ left: galleryCurrent * galleryTrack.clientWidth });
+      window.addEventListener("resize", function () { galleryJump(galleryPos); });
+
+      // Move on by itself after 10 seconds with no activity, but only while
+      // the gallery is on screen and the browser tab is open.
+      var galleryOnScreen = true;
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (entries) {
+          galleryOnScreen = entries[0].isIntersecting;
+        }, { threshold: 0.5 }).observe(gallery);
+      }
+      var galleryIdleTimer;
+      function galleryWait() {
+        clearTimeout(galleryIdleTimer);
+        if (reduceMotion) return;
+        galleryIdleTimer = setTimeout(function () {
+          if (galleryOnScreen && !document.hidden) galleryGo(galleryPos + 1);
+          galleryWait();
+        }, GALLERY_WAIT);
+      }
+      ["mousemove", "mousedown", "keydown", "touchstart", "wheel"].forEach(function (type) {
+        window.addEventListener(type, galleryWait, { passive: true });
       });
-      galleryShow(0);
+      galleryWait();
     }
+
+    // On touch screens there's no mouse, so a tap shows the captions for a few seconds.
+    var galleryCaptionTimer;
+    gallery.addEventListener("touchstart", function () {
+      gallery.classList.add("show-captions");
+      clearTimeout(galleryCaptionTimer);
+      galleryCaptionTimer = setTimeout(function () { gallery.classList.remove("show-captions"); }, 3000);
+    }, { passive: true });
   }
 
   /* ---------- Learning page: bookshelf ---------- */

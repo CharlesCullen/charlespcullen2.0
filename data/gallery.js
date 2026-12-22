@@ -2,8 +2,10 @@
   PHOTO GALLERY (Media page)
   ==========================
   Large photos that people swipe (on a phone) or click through with the
-  arrows (on a computer). The place and the photographer's name sit in the
-  bottom-left corner of each photo. The gallery is hidden while the list is empty.
+  arrows (on a computer). It loops endlessly, and moves on by itself after
+  10 seconds with no activity. The place and the photographer's name show
+  in the bottom-left corner when the mouse is over a photo (or for a few
+  seconds after a tap on a phone). The gallery is hidden while the list is empty.
 
   How to add a photo:
     1. Put the photo in the images/gallery folder. Use a wide (landscape)
