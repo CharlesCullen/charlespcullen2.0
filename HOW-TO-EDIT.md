@@ -11,7 +11,8 @@ save, and refresh the page in your browser to see the change.
 | Colours, fonts and layout for every page | `css/style.css` |
 | Your events (next event, calendar, results) | `data/events.js` |
 | Your partners | `data/partners.js` |
-| All photos and logos | the `images` folder |
+| All photos (sorted by year and country) | `images/photos` |
+| Logos, tab icon and link-preview picture | `images/logos` and `images/site` |
 | The code that makes things work (you shouldn't need to touch it) | `js/main.js` |
 
 ## See your changes
@@ -45,38 +46,62 @@ make the same change on every page.
 
 ## Swap a photo
 
-All photos are in the `images` folder:
+### Where the pictures live
 
-| File | Where it shows |
+| Folder | What's in it |
 |---|---|
-| `logo-cc.png` | The CC logo in the top corner (white; the site shows it dark on the white header) |
-| `home-hero-moth-foiling.jpg` | The big photo at the top |
-| `home-intro-portrait.jpg` | Next to the short introduction (upright photo) |
-| `home-instagram-1.jpg` to `home-instagram-6.jpg` | The six Instagram squares |
+| `images/photos` | My photo library: every sailing and life photo, in year and country folders, numbered (e.g. `2026/spain/2026-spain-02.jpg`). The rules for naming and adding photos are in `images/photos/README.md`. |
+| `images/logos` | My CC logo and the partner logos |
+| `images/site` | The tab icon and the link-preview picture |
+| `images/press` | The large press-kit downloads on the Media page |
+| `images/books` | Book covers, if I ever add my own |
 
-**Easiest way:** prepare your new photo at the same shape, give it **exactly the same
-name** as the one it replaces, and drop it into `images`, replacing the old file.
-Nothing else needs changing except the `alt="..."` description in `index.html`.
+### Which photo shows where
 
-**Or, with a new file name:**
+Each photo is saved **once**, and a page can use the same photo in several places.
 
-1. **Make the photo smaller first.** Aim for about 300 KB or less.
-   An easy way on a Mac: open the photo in **Preview** → **Tools** → **Adjust Size**,
-   set the width to 1920 for the top photo or 1080 for the others, then
-   **File** → **Export** as JPEG with the quality slider about two-thirds of the way.
-2. **Give it a clear name** in lowercase with dashes and no spaces, e.g.
-   `home-hero-moth-foiling.jpg`, and put it in the `images` folder.
-3. **Open `index.html`** and find the old file name (Cmd + F, search for the old name, e.g.
-   `home-hero-moth-foiling.jpg`).
-4. **Change the file name** in `src="..."` to the new one, e.g.
-   `src="images/home-hero-moth-foiling.jpg"`.
-5. **Update the `alt="..."` text** next to it so it describes the new photo, e.g.
-   `alt="Charlie foiling upwind at the Moth Worlds"`. Screen readers read this out
+| Page | Spot | Photo |
+|---|---|---|
+| Home | Big photo at the top | `2025/italy/2025-italy-02.jpg` |
+| Home | Next to the introduction | `pre-2025/pre-2025-05.jpg` |
+| Home and Media | The six Instagram squares (only shown until the live feed loads) | `2025-italy-01`, `2026-spain-01`, `2026-spain-02`, `2026-spain-03`, `2026-australia-02`, `pre-2025-06` |
+| About | Top photo | `2026/australia/2026-australia-03.jpg` |
+| About | "How I got here" | `2026/australia/2026-australia-05.jpg` |
+| About | Timeline: first time on the water | `pre-2025/pre-2025-04.jpg` |
+| About | Timeline: Optimist trials | `pre-2025/pre-2025-02.jpg` |
+| About | Timeline: Optimist (Ireland bib) | `pre-2025/pre-2025-03.jpg` |
+| About | Timeline: Laser | `pre-2025/pre-2025-01.jpg` |
+| About | Timeline: WASZP | `pre-2025/pre-2025-06.jpg` |
+| About | Timeline: Trinity graduation | `2025/ireland/2025-ireland-01.jpg` |
+| About | Timeline: Moth | `2026/australia/2026-australia-04.jpg` |
+| About | "What is a Moth?" | `2025/italy/2025-italy-01.jpg` |
+| About | Sailing | `2026/australia/2026-australia-01.jpg` |
+| About | Engineering | `2026/spain/2026-spain-03.jpg` |
+| Partners | Top photo | `2026/spain/2026-spain-02.jpg` |
+| Media | Gallery at the top | listed in `data/gallery.js` |
+| Media | Press kit previews | `2025-italy-02`, `2026-spain-02`, `2025-italy-01`, `pre-2025-05` |
+| Writing | Top photo | `2026/australia/2026-australia-05.jpg` |
+
+### Changing the photo in one spot
+
+1. **Put the new photo in the library** with its year, country and next number
+   (see `images/photos/README.md`). Aim for about 1920 pixels wide and under about 500 KB.
+   An easy way on a Mac: open it in **Preview** → **Tools** → **Adjust Size**, set the width
+   to 1920, then **File** → **Export** as JPEG with the quality slider about two-thirds of the way.
+2. **Open the page** (e.g. `index.html`) and find the spot: Cmd + F and search for the
+   photo's current name from the table above, e.g. `2025-italy-02`.
+3. **Change the file name** in `src="..."` to the new one, e.g.
+   `src="images/photos/2026/spain/2026-spain-04.jpg"`.
+4. **Update the `alt="..."` text** next to it so it describes the new photo, e.g.
+   `alt="Me foiling upwind at the Moth Worlds"`. Screen readers read this out
    to people who can't see the photo.
-6. Save and refresh. When you're happy, you can delete the old file.
+5. Save and refresh, and update the table above.
 
-Photos are cropped to fit their space automatically: the top photo fills the
-screen, the intro photo is upright, and the Instagram photos are square.
+Don't replace a library photo with a different photo under the same name: the same file may
+be used in other spots, and they would all change.
+
+Photos are cropped to fit their space automatically (except in the gallery): the top photos
+fill the screen, the intro photo is upright, and the Instagram photos are square.
 Keep the important part of each photo near its middle.
 
 ## Add an event
@@ -132,8 +157,8 @@ home page logos and the full cards on the Partners page:
 
 - Partners show in the order of the list. Move a block up or down to reorder.
 - `confirmed: false` adds a yellow "To confirm" tag, for partners that aren't agreed yet.
-- To add a logo, put it in `images` (e.g. `partner-north-sails.png`) and write
-  `logo: "images/partner-north-sails.png"`.
+- To add a logo, put it in `images/logos` (e.g. `partner-north-sails.png`) and write
+  `logo: "images/logos/partner-north-sails.png"`.
 - To link the card to their website, add the address, e.g. `website: "https://www.northsails.com"`.
 
 ## The About page (`about.html`)
@@ -148,7 +173,7 @@ home page logos and the full cards on the Partners page:
 ## The Media page (`media.html`)
 
 - **Gallery (top of the page):** the big photos you swipe through come from `data/gallery.js`. The steps are at
-  the top of the file. Put new photos in `images/gallery`. Each photo can have a place and a
+  the top of the file. Use photos from the library in `images/photos`. Each photo can have a place and a
   photographer: they appear in the bottom-left corner when the mouse is over the photo. Leave
   either one as `""` to hide it. The gallery loops endlessly and moves on by itself after
   10 seconds with no activity. To change the wait, change `GALLERY_WAIT` near the gallery part
@@ -206,11 +231,11 @@ by double-clicking without Wi-Fi.
 ## Link previews, tab icon and Google
 
 - **Link preview:** when someone shares my site on WhatsApp, LinkedIn or iMessage, it shows
-  `images/share-preview.jpg` with the page's title and description. To change the picture,
+  `images/site/share-preview.jpg` with the page's title and description. To change the picture,
   replace that file with another photo exactly **1200 × 630 pixels**, keeping the same name.
   The title and description come from the `<title>` and `description` lines at the top of each page.
   Apps remember previews for a while, so a new picture can take a few days to show everywhere.
-- **Tab icon:** `images/favicon.png` (small) and `images/apple-touch-icon.png` (phone home screen).
+- **Tab icon:** `images/site/favicon.png` (small) and `images/site/apple-touch-icon.png` (phone home screen).
 - **Page not found:** `404.html` is shown when someone visits an address that doesn't exist.
 - **Google:** `sitemap.xml` lists my pages for search engines. If I ever add a new page,
   add a line for it there too. `robots.txt` tells search engines where the sitemap is.

@@ -7,7 +7,7 @@
   For each partner:
   - name:      the company name.
   - initials:  shown in a circle if there's no logo.
-  - logo:      the logo file in the images folder, e.g. "images/partner-north-sails.png".
+  - logo:      the logo file in the images folder, e.g. "images/logos/partner-north-sails.png".
                Leave "" for none.
   - website:   the partner's website address. Leave "" for none.
   - category:  a one- or two-word label, e.g. "Sails".
@@ -28,7 +28,7 @@ const PARTNERS = [
   {
     name: "Gill Opticians",
     initials: "GO",
-    logo: "images/partner-gill-opticians.png",
+    logo: "images/logos/partner-gill-opticians.png",
     website: "https://gillopticians.ie",
     category: "Eyewear",
     about: "Opticians in Dalkey, established in 1977.",
@@ -39,7 +39,7 @@ const PARTNERS = [
   {
     name: "Aura Sports Cream",
     initials: "AS",
-    logo: "images/partner-aura-sports-cream.png",
+    logo: "images/logos/partner-aura-sports-cream.png",
     website: "https://aurasportscream.ie",
     category: "Sports care",
     about: "Makers of a sports recovery heat cream.",
@@ -50,7 +50,7 @@ const PARTNERS = [
   {
     name: "North Sails",
     initials: "NS",
-    logo: "images/partner-north-sails.png",
+    logo: "images/logos/partner-north-sails.png",
     website: "",
     category: "Sails",
     about: "Sailmakers.",
@@ -61,7 +61,7 @@ const PARTNERS = [
   {
     name: "ParkTurtle",
     initials: "PT",
-    logo: "images/partner-parkturtle.png",
+    logo: "images/logos/partner-parkturtle.png",
     website: "https://parkturtle.com",
     category: "Technology",
     about: "An online platform that helps yacht clubs and marinas manage boat parking and payments.",
@@ -72,7 +72,7 @@ const PARTNERS = [
   {
     name: "Vico Infrastructure",
     initials: "VI",
-    logo: "images/partner-vico-infrastructure.png",
+    logo: "images/logos/partner-vico-infrastructure.png",
     website: "https://www.vicoinfrastructure.com",
     category: "Infrastructure",
     about: "A sustainable infrastructure company.",
