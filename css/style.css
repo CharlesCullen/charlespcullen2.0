@@ -403,13 +403,14 @@ svg {
   scroll-snap-align: start;
   background: var(--ink);
 }
-/* "contain" shows the whole photo, never cropped or zoomed. Any space
-   left over (e.g. above and below on a phone) stays dark. */
+/* TRYING OUT (Dec 2026): "cover" makes each photo fill the whole screen,
+   cropping its edges to fit. To go back to showing the whole photo with
+   dark space around it, change "cover" back to "contain". */
 .gallery-slide img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
 }
 /* Dark fade along the top, so the menu stays readable over the photo */
 .gallery-slide::before {
