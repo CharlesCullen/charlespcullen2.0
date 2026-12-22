@@ -496,8 +496,10 @@
 
   var galleryTrack = document.getElementById("gallery-track");
   var galleryPhotos = typeof GALLERY !== "undefined" ? GALLERY : [];
+  if (galleryTrack && !galleryPhotos.length) {
+    document.getElementById("gallery").hidden = true;
+  }
   if (galleryTrack && galleryPhotos.length) {
-    document.getElementById("gallery").hidden = false;
     var galleryPrev = document.getElementById("gallery-prev");
     var galleryNext = document.getElementById("gallery-next");
     var galleryCount = document.getElementById("gallery-count");

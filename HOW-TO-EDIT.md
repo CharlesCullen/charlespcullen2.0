@@ -147,7 +147,7 @@ home page logos and the full cards on the Partners page:
 
 ## The Media page (`media.html`)
 
-- **Gallery:** the big photos you swipe through come from `data/gallery.js`. The steps are at
+- **Gallery (top of the page):** the big photos you swipe through come from `data/gallery.js`. The steps are at
   the top of the file. Put new photos in `images/gallery`. Each photo has a place and a
   photographer, shown in its bottom-left corner.
 - **Press articles ("Featured in"):** add them to `data/press.js`. The steps are at the top of

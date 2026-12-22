@@ -381,9 +381,9 @@ svg {
 .section--ink { background: var(--ink); color: rgba(255, 255, 255, 0.78); }
 .section--ink h2 { color: #fff; }
 
-/* ---------- Photo gallery (Media page) ----------
-   One big photo at a time, edge to edge. Swipe or use the arrows. */
-.gallery-section { padding-bottom: 0; }
+/* ---------- Photo gallery (top of the Media page) ----------
+   One big photo at a time, filling the screen. Swipe or use the arrows. */
+.gallery-section { background: var(--ink); }
 .gallery { position: relative; }
 .gallery-track {
   display: flex;
@@ -397,10 +397,9 @@ svg {
   position: relative;
   flex: 0 0 100%;
   margin: 0;
-  height: 70vh;
-  height: 70svh;
-  min-height: 320px;
-  max-height: 860px;
+  height: 100vh;
+  height: 100svh;
+  min-height: 480px;
   scroll-snap-align: start;
   background: var(--navy);
 }
@@ -409,6 +408,16 @@ svg {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+/* Dark fade along the top, so the menu stays readable over the photo */
+.gallery-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 160px;
+  background: linear-gradient(180deg, rgba(10, 26, 41, 0.55) 0%, rgba(10, 26, 41, 0) 100%);
+  pointer-events: none;
+  z-index: 1;
 }
 /* Dark fade along the bottom so the caption stays readable */
 .gallery-slide::after {
@@ -481,7 +490,6 @@ svg {
 .gallery-arrow--prev { left: 12px; }
 .gallery-arrow--next { right: 12px; }
 @media (min-width: 820px) {
-  .gallery-slide { height: 80vh; height: 80svh; }
   .gallery-caption { left: 40px; bottom: 36px; }
   .gallery-location { font-size: 1.4rem; }
   .gallery-count { right: 40px; bottom: 36px; }

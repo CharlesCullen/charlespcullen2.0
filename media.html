@@ -68,35 +68,14 @@
   <main id="main">
 
     <!-- ================================================================
-         1. TOP PHOTO
-         To swap the photo, change the file name in src="..." and the
-         alt="..." description.
-         ================================================================ -->
-    <section class="hero hero--page">
-      <img class="hero-photo" src="images/media-hero-fleet.jpg"
-           alt="A fleet of Moths foiling together near the shore">
-      <div class="hero-shade" aria-hidden="true"></div>
-
-      <div class="container hero-content">
-        <p class="eyebrow eyebrow--light">In the spotlight</p>
-        <h1 class="hero-title">Media</h1>
-      </div>
-    </section>
-
-
-    <!-- ================================================================
-         2. GALLERY
+         1. GALLERY (top of the page)
          Big photos to swipe or click through, with the place and the
          photographer in the bottom-left corner. The photos come from
-         data/gallery.js: add, remove or reorder them there.
+         data/gallery.js: add, remove or reorder them there. The first
+         photo in that list is the one people see first.
          ================================================================ -->
-    <section class="section section--ink gallery-section" id="gallery" hidden>
-      <div class="container">
-        <div class="section-head section-head--center">
-          <p class="eyebrow eyebrow--copper">Gallery</p>
-          <h2>On the water</h2>
-        </div>
-      </div>
+    <section class="gallery-section" id="gallery">
+      <h1 class="visually-hidden">Media</h1>
 
       <div class="gallery">
         <div class="gallery-track" id="gallery-track" tabindex="0" role="region"
@@ -117,7 +96,7 @@
 
 
     <!-- ================================================================
-         3. LATEST FROM INSTAGRAM
+         2. LATEST FROM INSTAGRAM
          Shows your latest posts by themselves once data/instagram.js has
          your feed link. Until then, the six photos below show instead.
          ================================================================ -->
@@ -148,11 +127,104 @@
 
 
     <!-- ================================================================
-         4. ALL MY CHANNELS
+         3. FEATURED IN (press articles)
+         Filled in automatically from data/press.js, newest first.
+         ================================================================ -->
+    <section class="section section--light" id="press">
+      <div class="container container--narrow">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Press</p>
+          <h2>Featured in</h2>
+        </div>
+
+        <div class="press-list" id="press-list">
+          <!-- The website fills this in. -->
+        </div>
+
+        <!-- Shown only while data/press.js is empty -->
+        <p class="empty-note" id="press-empty" hidden>
+          I'm gathering my press coverage here. In the meantime, you'll find articles on
+          <a href="https://www.linkedin.com/in/charlespcullen/">my LinkedIn</a>.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         4. VIDEOS
+         Filled in automatically from data/videos.js.
+         ================================================================ -->
+    <section class="section section--navy" id="videos">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow eyebrow--copper">Watch</p>
+          <h2>Videos</h2>
+        </div>
+
+        <div class="video-grid" id="video-grid">
+          <!-- The website fills this in. -->
+        </div>
+
+        <!-- Shown only while data/videos.js is empty -->
+        <p class="empty-note empty-note--dark" id="videos-empty" hidden>
+          I make videos about the engineering and science behind sailing. My explainer on
+          apparent wind passed 500,000 views. Watch them on
+          <a href="https://www.instagram.com/charlespcullen/">my Instagram</a>.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         5. PRESS KIT
+         A short biography and photos journalists can download.
+         The bio is written in the third person so it can be copied
+         straight into an article. The photos are in images/press.
+         ================================================================ -->
+    <section class="section section--light" id="press-kit">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">For journalists</p>
+          <h2>Press kit</h2>
+          <p class="section-intro">A short biography and photos you're welcome to use. Please credit the photographer where one is shown.</p>
+        </div>
+
+        <div class="press-kit">
+          <div class="bio-card">
+            <h3>Short biography</h3>
+            <p id="press-bio">Charles “Charlie” Cullen is a full-time Moth sailor from Dublin, Ireland. In 2026 he finished 4th at the Moth European Championship and 13th at the Moth World Championship, and in 2027 he races the Moth Europeans and the Moth Worlds in Hawaii. Before the Moth, he won six Irish WASZP national titles, the 2021 WASZP Slalom European title and the U21 WASZP World and European titles. A first-class honours graduate in Mechanical Engineering with Management from Trinity College Dublin, he founded ParkTurtle, a boat parking and payments platform used by yacht clubs and marinas in five countries.</p>
+            <button class="button button--navy" type="button" id="copy-bio">Copy biography</button>
+          </div>
+
+          <!-- Download photos: each one links to a large version in images/press -->
+          <div class="downloads">
+            <a class="download" href="images/press/charlie-cullen-moth-racing.jpg" download>
+              <img src="images/home-hero-moth-foiling.jpg" alt="Me racing my Moth past a turning mark" loading="lazy">
+              <span>Racing, close-up</span>
+            </a>
+            <a class="download" href="images/press/charlie-cullen-moth-foiling.jpg" download>
+              <img src="images/partners-hero-moth.jpg" alt="Me foiling my Moth with the Gill Opticians sail" loading="lazy">
+              <span>Foiling, side-on</span>
+            </a>
+            <a class="download" href="images/press/charlie-cullen-moth-blue-water.jpg" download>
+              <img src="images/about-what-is-a-moth.jpg" alt="Me foiling over blue water" loading="lazy">
+              <span>Foiling, blue water</span>
+            </a>
+            <a class="download" href="images/press/charlie-cullen-portrait.jpg" download>
+              <img src="images/home-intro-portrait.jpg" alt="Me on the dock, giving two thumbs up" loading="lazy">
+              <span>Portrait</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         6. ALL MY CHANNELS ("Follow along")
          One card per channel. To add one, copy a whole <a class="channel">
          block and change the link, name, handle and sentence.
          ================================================================ -->
-    <section class="section section--light" id="channels">
+    <section class="section section--warm" id="channels">
       <div class="container">
         <div class="section-head section-head--center">
           <p class="eyebrow">Channels</p>
@@ -203,100 +275,6 @@
             <span class="channel-handle">CharlesCullen</span>
             <span class="channel-text">My code and projects, including this website.</span>
           </a>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ================================================================
-         5. FEATURED IN (press articles)
-         Filled in automatically from data/press.js, newest first.
-         ================================================================ -->
-    <section class="section section--warm" id="press">
-      <div class="container container--narrow">
-        <div class="section-head section-head--center">
-          <p class="eyebrow">Press</p>
-          <h2>Featured in</h2>
-        </div>
-
-        <div class="press-list" id="press-list">
-          <!-- The website fills this in. -->
-        </div>
-
-        <!-- Shown only while data/press.js is empty -->
-        <p class="empty-note" id="press-empty" hidden>
-          I'm gathering my press coverage here. In the meantime, you'll find articles on
-          <a href="https://www.linkedin.com/in/charlespcullen/">my LinkedIn</a>.
-        </p>
-      </div>
-    </section>
-
-
-    <!-- ================================================================
-         6. VIDEOS
-         Filled in automatically from data/videos.js.
-         ================================================================ -->
-    <section class="section section--navy" id="videos">
-      <div class="container">
-        <div class="section-head section-head--center">
-          <p class="eyebrow eyebrow--copper">Watch</p>
-          <h2>Videos</h2>
-        </div>
-
-        <div class="video-grid" id="video-grid">
-          <!-- The website fills this in. -->
-        </div>
-
-        <!-- Shown only while data/videos.js is empty -->
-        <p class="empty-note empty-note--dark" id="videos-empty" hidden>
-          I make videos about the engineering and science behind sailing. My explainer on
-          apparent wind passed 500,000 views. Watch them on
-          <a href="https://www.instagram.com/charlespcullen/">my Instagram</a>.
-        </p>
-      </div>
-    </section>
-
-
-    <!-- ================================================================
-         7. PRESS KIT
-         A short biography and photos journalists can download.
-         The bio is written in the third person so it can be copied
-         straight into an article. The photos are in images/press.
-         ================================================================ -->
-    <section class="section section--light" id="press-kit">
-      <div class="container">
-        <div class="section-head section-head--center">
-          <p class="eyebrow">For journalists</p>
-          <h2>Press kit</h2>
-          <p class="section-intro">A short biography and photos you're welcome to use. Please credit the photographer where one is shown.</p>
-        </div>
-
-        <div class="press-kit">
-          <div class="bio-card">
-            <h3>Short biography</h3>
-            <p id="press-bio">Charles “Charlie” Cullen is a full-time Moth sailor from Dublin, Ireland. In 2026 he finished 4th at the Moth European Championship and 13th at the Moth World Championship, and in 2027 he races the Moth Europeans and the Moth Worlds in Hawaii. Before the Moth, he won six Irish WASZP national titles, the 2021 WASZP Slalom European title and the U21 WASZP World and European titles. A first-class honours graduate in Mechanical Engineering with Management from Trinity College Dublin, he founded ParkTurtle, a boat parking and payments platform used by yacht clubs and marinas in five countries.</p>
-            <button class="button button--navy" type="button" id="copy-bio">Copy biography</button>
-          </div>
-
-          <!-- Download photos: each one links to a large version in images/press -->
-          <div class="downloads">
-            <a class="download" href="images/press/charlie-cullen-moth-racing.jpg" download>
-              <img src="images/home-hero-moth-foiling.jpg" alt="Me racing my Moth past a turning mark" loading="lazy">
-              <span>Racing, close-up</span>
-            </a>
-            <a class="download" href="images/press/charlie-cullen-moth-foiling.jpg" download>
-              <img src="images/partners-hero-moth.jpg" alt="Me foiling my Moth with the Gill Opticians sail" loading="lazy">
-              <span>Foiling, side-on</span>
-            </a>
-            <a class="download" href="images/press/charlie-cullen-moth-blue-water.jpg" download>
-              <img src="images/about-what-is-a-moth.jpg" alt="Me foiling over blue water" loading="lazy">
-              <span>Foiling, blue water</span>
-            </a>
-            <a class="download" href="images/press/charlie-cullen-portrait.jpg" download>
-              <img src="images/home-intro-portrait.jpg" alt="Me on the dock, giving two thumbs up" loading="lazy">
-              <span>Portrait</span>
-            </a>
-          </div>
         </div>
       </div>
     </section>
