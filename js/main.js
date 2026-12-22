@@ -452,7 +452,7 @@
       .catch(function () { /* keep the normal photos */ });
   }
 
-  /* ---------- Blog page: latest Substack posts ----------
+  /* ---------- Writing page: latest Substack posts ----------
      Substack doesn't let other websites read its feed directly, so this
      goes through rss2json.com, a free converter. If it fails, the page
      shows a "Read my posts on Substack" link instead. */
@@ -489,7 +489,7 @@
     }
   }
 
-  /* ---------- Blog page: bookshelf ---------- */
+  /* ---------- Learning page: bookshelf ---------- */
 
   var bookList = document.getElementById("book-list");
   var books = typeof BOOKS !== "undefined" ? BOOKS : [];
@@ -552,12 +552,13 @@
     addGenreGroup("Also on my shelf", books.filter(function (b) { return !b.reading && !b.recommended; }));
   }
 
-  /* ---------- Blog page: reading and videos I recommend ----------
+  /* ---------- Learning page: essays and videos I recommend ----------
      Simple lists of linked titles, from data/recommended.js. */
 
+  var linkLists = document.getElementById("link-lists");
   function addLinkGroup(heading, list) {
-    if (!bookList || !list.length) return;
-    document.getElementById("bookshelf").hidden = false;
+    if (!linkLists || !list.length) return;
+    document.getElementById("essays-videos").hidden = false;
     var group = el("div", "shelf-group");
     group.appendChild(el("h3", "shelf-group-title", heading));
     var rows = el("div", "post-list");
@@ -570,17 +571,17 @@
       rows.appendChild(link);
     });
     group.appendChild(rows);
-    bookList.appendChild(group);
+    linkLists.appendChild(group);
   }
-  addLinkGroup("Reading I recommend", typeof RECOMMENDED_READING !== "undefined" ? RECOMMENDED_READING : []);
-  addLinkGroup("Videos I recommend", typeof RECOMMENDED_VIDEOS !== "undefined" ? RECOMMENDED_VIDEOS : []);
+  addLinkGroup("Essays & articles", typeof RECOMMENDED_READING !== "undefined" ? RECOMMENDED_READING : []);
+  addLinkGroup("Videos", typeof RECOMMENDED_VIDEOS !== "undefined" ? RECOMMENDED_VIDEOS : []);
 
-  /* ---------- "Recommend something to me" box (from data/site.js) ----------
+  /* ---------- Learning page: "Recommend something to me" (from data/site.js) ----------
      Hidden while RECOMMEND_EMAIL is "". The email opens with a short
      form already typed in, so people know what to send. */
 
   var recommendEmail = typeof RECOMMEND_EMAIL !== "undefined" ? String(RECOMMEND_EMAIL).trim() : "";
-  var recommendBox = document.getElementById("recommend-box");
+  var recommendBox = document.getElementById("recommend");
   if (recommendEmail && recommendBox) {
     var recommendBody =
       "Is it a book, essay or video?\n\n" +

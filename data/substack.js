@@ -1,7 +1,7 @@
 /*
   SUBSTACK
   ========
-  The Blog page shows your latest posts from this Substack, and its
+  The Writing page shows your latest posts from this Substack, and its
   Subscribe button points here. Change the address if you move.
 */
 

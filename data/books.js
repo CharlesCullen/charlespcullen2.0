@@ -1,5 +1,5 @@
 /*
-  BOOKSHELF (Blog page)
+  BOOKSHELF (Learning page)
   =====================
   The page sorts the books into shelves by itself, in this order:
     1. "Currently reading": books with reading: true

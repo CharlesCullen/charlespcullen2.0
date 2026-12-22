@@ -156,11 +156,18 @@ home page logos and the full cards on the Partners page:
 - **Press kit:** the biography is in `media.html`. It's written in the third person on purpose,
   so journalists can copy it straight into an article. The large download photos are in `images/press`.
 
-## The Blog page (`blog.html`)
+## The Writing page (`writing.html`)
+
+This used to be called Blog. `blog.html` is now just a small page that forwards old links
+to `writing.html`, so leave it in place.
 
 - **Substack posts:** these appear by themselves. Every time you publish on A Sailor's Log,
-  the newest title shows on the Blog page and links to the article on Substack. Your Substack
+  the newest title shows on the Writing page and links to the article on Substack. Your Substack
   address is in `data/substack.js` if it ever changes.
+- **Poems:** for now this says "Coming soon". Change the words directly in `writing.html`.
+
+## The Learning page (`learning.html`)
+
 - **What I'm reading:** add books to `data/books.js`. The steps are at the top of the file.
   The page sorts them into shelves by itself: **Currently reading** (`reading: true`), then
   **Books I recommend** (`recommended: true`), then **Also on my shelf** (everything else).
@@ -169,10 +176,12 @@ home page logos and the full cards on the Partners page:
   If you give a book its ISBN (the number above the barcode), the cover appears by itself,
   and clicking the book opens its Goodreads page. Or put your own cover photo in `images/books`
   and write its file name in `cover`. If a cover comes out wrong, try the ISBN of another edition.
-- **Reading and videos I recommend:** add articles and videos to `data/recommended.js`.
-  They show under the books as a simple list of linked titles. Each list stays hidden while
-  it's empty.
-- **Poems:** for now this says "Coming soon". Change the words directly in `blog.html`.
+- **Essays and videos:** add them to `data/recommended.js`. They show under the books as
+  simple lists of linked titles. Each list stays hidden while it's empty.
+- **Recommend something to me:** this section stays hidden until you add an email address
+  to `RECOMMEND_EMAIL` in `data/site.js` (see "Site settings" below).
+- **Top photo:** the page has a plain navy top for now. The steps to add a photo are in a
+  note at the top of `learning.html`.
 
 ## Live Instagram feed
 
@@ -203,6 +212,10 @@ by double-clicking without Wi-Fi.
 
 - **Partner email:** once partner@charlespcullen.com works, type it between the quote marks
   of `PARTNER_EMAIL`. The "Partner with me" button then opens an email instead of LinkedIn.
+- **Recommendation email:** type an address between the quote marks of `RECOMMEND_EMAIL`.
+  The "Recommend something to me" section then appears on the Learning page, and its button
+  opens an email with a short form already filled in. The code is public, so only use an
+  address you're happy for anyone to see.
 - **Visitor stats:** once you've signed up at goatcounter.com, type your code (the first part
   of your dashboard address) between the quote marks of `GOATCOUNTER_CODE`. Visits are only
   counted on the live site, so double-clicking a file on your Mac won't count.

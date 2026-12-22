@@ -1,8 +1,8 @@
 /*
-  READING AND VIDEOS I RECOMMEND (Blog page)
+  ESSAYS AND VIDEOS I RECOMMEND (Learning page)
   ==========================================
-  These show under my books as simple lists of linked titles.
-  Each list stays hidden while it's empty.
+  These show under my books as simple lists of linked titles:
+  "Essays & articles" and "Videos". Each list stays hidden while it's empty.
 
   How to add one: copy the example block (from { to },), paste it inside
   the right list between [ and ], remove the // at the start of each line,

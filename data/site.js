@@ -10,8 +10,8 @@
      (This site's code is public: only use an address I'm happy for anyone to see.)
 
   2. RECOMMEND_EMAIL: where people send me book, essay and video ideas
-     (the "Recommend something to me" box on the Blog page).
-     While it's "", the box is hidden. Same rule as above: the code is
+     (the "Recommend something to me" section on the Learning page).
+     While it's "", that section is hidden. Same rule as above: the code is
      public, so only use an address I'm happy for anyone to see.
      It can be the same address as PARTNER_EMAIL.
 
