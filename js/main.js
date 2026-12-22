@@ -517,6 +517,7 @@
         if (photo.location) caption.appendChild(el("span", "gallery-location", photo.location));
         if (photo.credit) caption.appendChild(el("span", "gallery-credit", "Photo: " + photo.credit));
         slide.appendChild(caption);
+        slide.classList.add("has-caption");
       }
       galleryTrack.appendChild(slide);
     });

@@ -401,13 +401,15 @@ svg {
   height: 100svh;
   min-height: 480px;
   scroll-snap-align: start;
-  background: var(--navy);
+  background: var(--ink);
 }
+/* "contain" shows the whole photo, never cropped or zoomed. Any space
+   left over (e.g. above and below on a phone) stays dark. */
 .gallery-slide img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 /* Dark fade along the top, so the menu stays readable over the photo */
 .gallery-slide::before {
@@ -419,8 +421,9 @@ svg {
   pointer-events: none;
   z-index: 1;
 }
-/* Dark fade along the bottom so the caption stays readable */
-.gallery-slide::after {
+/* Dark fade along the bottom so the caption stays readable
+   (only on photos that have a caption) */
+.gallery-slide.has-caption::after {
   content: "";
   position: absolute;
   inset: auto 0 0 0;
