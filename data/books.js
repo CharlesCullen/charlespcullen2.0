@@ -131,6 +131,16 @@ const BOOKS = [
     cover: ""
   },
   {
+    title: "The Achievement Habit",
+    author: "Bernard Roth",
+    genre: "Mindset & performance",
+    reading: false,
+    recommended: true,
+    why: "",
+    isbn: "9780062356109",
+    cover: ""
+  },
+  {
     title: "The Daily Stoic",
     author: "Ryan Holiday",
     genre: "Philosophy & life",
