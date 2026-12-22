@@ -577,8 +577,9 @@
   addLinkGroup("Videos", typeof RECOMMENDED_VIDEOS !== "undefined" ? RECOMMENDED_VIDEOS : []);
 
   /* ---------- Learning page: "Recommend something to me" (from data/site.js) ----------
-     Hidden while RECOMMEND_EMAIL is "". The email opens with a short
-     form already typed in, so people know what to send. */
+     While RECOMMEND_EMAIL is "", the button keeps its LinkedIn link.
+     Once it's set, the button opens an email with a short form already
+     typed in, so people know what to send. */
 
   var recommendEmail = typeof RECOMMEND_EMAIL !== "undefined" ? String(RECOMMEND_EMAIL).trim() : "";
   var recommendBox = document.getElementById("recommend");
@@ -602,7 +603,8 @@
       line.appendChild(link);
       line.hidden = false;
     });
-    recommendBox.hidden = false;
+    var recommendIntro = recommendBox.querySelector(".section-intro");
+    if (recommendIntro) recommendIntro.textContent = "Come across a book, essay or video you think I'd like? Send it my way.";
   }
 
   /* ---------- Partner email (from data/site.js) ----------

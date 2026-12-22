@@ -178,8 +178,9 @@ to `writing.html`, so leave it in place.
   and write its file name in `cover`. If a cover comes out wrong, try the ISBN of another edition.
 - **Essays and videos:** add them to `data/recommended.js`. They show under the books as
   simple lists of linked titles. Each list stays hidden while it's empty.
-- **Recommend something to me:** this section stays hidden until you add an email address
-  to `RECOMMEND_EMAIL` in `data/site.js` (see "Site settings" below).
+- **Recommend something to me:** the button goes to your LinkedIn, so people can send you
+  a note there. If you later add an email address to `RECOMMEND_EMAIL` in `data/site.js`,
+  it switches to email by itself (see "Site settings" below).
 - **Top photo:** the page has a plain navy top for now. The steps to add a photo are in a
   note at the top of `learning.html`.
 
@@ -213,8 +214,8 @@ by double-clicking without Wi-Fi.
 - **Partner email:** once partner@charlespcullen.com works, type it between the quote marks
   of `PARTNER_EMAIL`. The "Partner with me" button then opens an email instead of LinkedIn.
 - **Recommendation email:** type an address between the quote marks of `RECOMMEND_EMAIL`.
-  The "Recommend something to me" section then appears on the Learning page, and its button
-  opens an email with a short form already filled in. The code is public, so only use an
+  The "Recommend something to me" button on the Learning page then opens an email with a
+  short form already filled in, instead of going to LinkedIn. The code is public, so only use an
   address you're happy for anyone to see.
 - **Visitor stats:** once you've signed up at goatcounter.com, type your code (the first part
   of your dashboard address) between the quote marks of `GOATCOUNTER_CODE`. Visits are only
