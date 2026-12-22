@@ -525,7 +525,8 @@
         img.alt = photo.alt || "";
       }
       slide.appendChild(img);
-      if (photo.location || photo.credit) {
+      var showCaptions = typeof GALLERY_SHOW_CAPTIONS === "undefined" || GALLERY_SHOW_CAPTIONS;
+      if (showCaptions && (photo.location || photo.credit)) {
         var caption = el("figcaption", "gallery-caption");
         if (photo.location) caption.appendChild(el("span", "gallery-location", photo.location));
         if (photo.credit) caption.appendChild(el("span", "gallery-credit", "Photo: " + photo.credit));

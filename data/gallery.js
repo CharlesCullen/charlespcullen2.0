@@ -24,6 +24,10 @@
               by itself. Leave it as "" if I don't know, and nothing shows.
 */
 
+// CAPTIONS SWITCH: false = no place or photographer shown on any photo.
+// Change to true to show them again (the details below are kept).
+const GALLERY_SHOW_CAPTIONS = false;
+
 const GALLERY = [
   {
     src: "images/photos/2025/italy/2025-italy-01.jpg",

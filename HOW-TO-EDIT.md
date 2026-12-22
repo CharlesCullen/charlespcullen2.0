@@ -175,7 +175,8 @@ home page logos and the full cards on the Partners page:
 - **Gallery (top of the page):** the big photos you swipe through come from `data/gallery.js`. The steps are at
   the top of the file. Use photos from the library in `images/photos`. Each photo can have a place and a
   photographer: they appear in the bottom-left corner when the mouse is over the photo. Leave
-  either one as `""` to hide it. The gallery loops endlessly and moves on by itself after
+  either one as `""` to hide it. Captions are switched off for now: to bring them back, change
+  `GALLERY_SHOW_CAPTIONS = false` to `true` near the top of `data/gallery.js`. The gallery loops endlessly and moves on by itself after
   5 seconds with no activity. To change the wait, change `GALLERY_WAIT` near the gallery part
   of `js/main.js` (5000 means 5 seconds).
 - **Press articles ("Featured in"):** add them to `data/press.js`. The steps are at the top of
