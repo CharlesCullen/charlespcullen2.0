@@ -85,7 +85,39 @@
 
 
     <!-- ================================================================
-         2. LATEST FROM INSTAGRAM
+         2. GALLERY
+         Big photos to swipe or click through, with the place and the
+         photographer in the bottom-left corner. The photos come from
+         data/gallery.js: add, remove or reorder them there.
+         ================================================================ -->
+    <section class="section section--ink gallery-section" id="gallery" hidden>
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow eyebrow--copper">Gallery</p>
+          <h2>On the water</h2>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery-track" id="gallery-track" tabindex="0" role="region"
+             aria-label="Photo gallery. Swipe, or use the arrow keys, to move between photos.">
+          <!-- The website fills this in. -->
+        </div>
+
+        <button class="gallery-arrow gallery-arrow--prev" type="button" id="gallery-prev" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="gallery-arrow gallery-arrow--next" type="button" id="gallery-next" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+
+        <p class="gallery-count" id="gallery-count" aria-live="polite"></p>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         3. LATEST FROM INSTAGRAM
          Shows your latest posts by themselves once data/instagram.js has
          your feed link. Until then, the six photos below show instead.
          ================================================================ -->
@@ -116,7 +148,7 @@
 
 
     <!-- ================================================================
-         3. ALL MY CHANNELS
+         4. ALL MY CHANNELS
          One card per channel. To add one, copy a whole <a class="channel">
          block and change the link, name, handle and sentence.
          ================================================================ -->
@@ -177,7 +209,7 @@
 
 
     <!-- ================================================================
-         4. FEATURED IN (press articles)
+         5. FEATURED IN (press articles)
          Filled in automatically from data/press.js, newest first.
          ================================================================ -->
     <section class="section section--warm" id="press">
@@ -201,7 +233,7 @@
 
 
     <!-- ================================================================
-         5. VIDEOS
+         6. VIDEOS
          Filled in automatically from data/videos.js.
          ================================================================ -->
     <section class="section section--navy" id="videos">
@@ -226,7 +258,7 @@
 
 
     <!-- ================================================================
-         6. PRESS KIT
+         7. PRESS KIT
          A short biography and photos journalists can download.
          The bio is written in the third person so it can be copied
          straight into an article. The photos are in images/press.
@@ -335,6 +367,7 @@
   <script src="data/press.js"></script>
   <script src="data/videos.js"></script>
   <script src="data/instagram.js"></script>
+  <script src="data/gallery.js"></script>
   <script src="data/site.js"></script>
   <script src="js/main.js"></script>
 </body>

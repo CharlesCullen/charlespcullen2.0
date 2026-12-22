@@ -5,6 +5,7 @@
   - turns the header solid when you scroll and opens the phone menu
   - fills in the next event, the season calendar and the results from data/events.js
   - fills in the partner cards from data/partners.js
+  - builds the photo gallery on the Media page from data/gallery.js
 */
 
 (function () {
@@ -486,6 +487,81 @@
           });
         })
         .catch(showNoPosts);
+    }
+  }
+
+  /* ---------- Media page: photo gallery (from data/gallery.js) ----------
+     One big photo at a time. Swipe on a phone; arrows or the arrow keys on
+     a computer. Place and photographer sit in the bottom-left corner. */
+
+  var galleryTrack = document.getElementById("gallery-track");
+  var galleryPhotos = typeof GALLERY !== "undefined" ? GALLERY : [];
+  if (galleryTrack && galleryPhotos.length) {
+    document.getElementById("gallery").hidden = false;
+    var galleryPrev = document.getElementById("gallery-prev");
+    var galleryNext = document.getElementById("gallery-next");
+    var galleryCount = document.getElementById("gallery-count");
+
+    galleryPhotos.forEach(function (photo, i) {
+      var slide = el("figure", "gallery-slide");
+      slide.setAttribute("aria-label", "Photo " + (i + 1) + " of " + galleryPhotos.length);
+      var img = el("img");
+      img.src = photo.src;
+      img.alt = photo.alt || "";
+      if (i > 0) img.loading = "lazy";
+      slide.appendChild(img);
+      if (photo.location || photo.credit) {
+        var caption = el("figcaption", "gallery-caption");
+        if (photo.location) caption.appendChild(el("span", "gallery-location", photo.location));
+        if (photo.credit) caption.appendChild(el("span", "gallery-credit", "Photo: " + photo.credit));
+        slide.appendChild(caption);
+      }
+      galleryTrack.appendChild(slide);
+    });
+
+    // Which photo is showing. Arrows and keys set it straight away;
+    // swiping sets it once the scroll stops.
+    var galleryCurrent = 0;
+    function galleryIndex() {
+      return Math.round(galleryTrack.scrollLeft / galleryTrack.clientWidth);
+    }
+    function galleryGo(i) {
+      i = Math.max(0, Math.min(galleryPhotos.length - 1, i));
+      galleryCurrent = i;
+      galleryShow(i);
+      galleryTrack.scrollTo({ left: i * galleryTrack.clientWidth, behavior: reduceMotion ? "auto" : "smooth" });
+    }
+    function galleryUpdate() {
+      galleryCurrent = galleryIndex();
+      galleryShow(galleryCurrent);
+    }
+    function galleryShow(i) {
+      galleryCount.textContent = (i + 1) + " / " + galleryPhotos.length;
+      galleryPrev.disabled = i === 0;
+      galleryNext.disabled = i === galleryPhotos.length - 1;
+    }
+
+    if (galleryPhotos.length < 2) {
+      galleryPrev.hidden = true;
+      galleryNext.hidden = true;
+      galleryCount.hidden = true;
+    } else {
+      galleryPrev.addEventListener("click", function () { galleryGo(galleryCurrent - 1); });
+      galleryNext.addEventListener("click", function () { galleryGo(galleryCurrent + 1); });
+      galleryTrack.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowLeft") { e.preventDefault(); galleryGo(galleryCurrent - 1); }
+        if (e.key === "ArrowRight") { e.preventDefault(); galleryGo(galleryCurrent + 1); }
+      });
+      var galleryTimer;
+      galleryTrack.addEventListener("scroll", function () {
+        clearTimeout(galleryTimer);
+        galleryTimer = setTimeout(galleryUpdate, 120);
+      }, { passive: true });
+      // Keep the same photo in view if the window changes size.
+      window.addEventListener("resize", function () {
+        galleryTrack.scrollTo({ left: galleryCurrent * galleryTrack.clientWidth });
+      });
+      galleryShow(0);
     }
   }
 
