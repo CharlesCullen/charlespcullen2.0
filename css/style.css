@@ -412,26 +412,6 @@ svg {
   height: 100%;
   object-fit: cover;
 }
-/* Dark fade along the top, so the menu stays readable over the photo */
-.gallery-slide::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 auto 0;
-  height: 160px;
-  background: linear-gradient(180deg, rgba(10, 26, 41, 0.55) 0%, rgba(10, 26, 41, 0) 100%);
-  pointer-events: none;
-  z-index: 1;
-}
-/* Dark fade along the bottom so the caption stays readable
-   (only on photos that have a caption) */
-.gallery-slide.has-caption::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 0 0;
-  height: 45%;
-  background: linear-gradient(180deg, rgba(10, 26, 41, 0) 0%, rgba(10, 26, 41, 0.8) 100%);
-  pointer-events: none;
-}
 .gallery-caption {
   position: absolute;
   left: 20px;
@@ -442,7 +422,8 @@ svg {
   flex-direction: column;
   gap: 4px;
   color: #fff;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
+  /* No dark fade behind the caption, so a soft shadow keeps it readable */
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7), 0 0 14px rgba(0, 0, 0, 0.5);
 }
 .gallery-location {
   font-family: var(--font-heading);
@@ -456,22 +437,18 @@ svg {
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.85);
 }
-/* Captions (and the dark fade behind them) stay hidden until the mouse is
-   over the gallery, a keyboard user moves into it, or a phone user taps it. */
-.gallery-caption,
-.gallery-slide.has-caption::after {
+/* Captions stay hidden until the mouse is over the gallery, a keyboard
+   user moves into it, or a phone user taps it. */
+.gallery-caption {
   opacity: 0;
   transition: opacity 0.4s;
 }
 .gallery.show-captions .gallery-caption,
-.gallery.show-captions .gallery-slide.has-caption::after,
-.gallery:has(:focus-visible) .gallery-caption,
-.gallery:has(:focus-visible) .gallery-slide.has-caption::after {
+.gallery:has(:focus-visible) .gallery-caption {
   opacity: 1;
 }
 @media (hover: hover) {
-  .gallery:hover .gallery-caption,
-  .gallery:hover .gallery-slide.has-caption::after { opacity: 1; }
+  .gallery:hover .gallery-caption { opacity: 1; }
 }
 
 .gallery-arrow {
