@@ -154,6 +154,8 @@ svg {
 }
 .button--copper { background: var(--copper); color: var(--ink); }
 .button--copper:hover { background: #D4B086; }
+.button--navy { background: var(--navy); color: #fff; }
+.button--navy:hover { background: var(--ink); }
 .button--outline-light { border-color: rgba(255, 255, 255, 0.85); color: #fff; }
 .button--outline-light:hover { background: #fff; color: var(--ink); }
 
@@ -1248,6 +1250,23 @@ a.book:hover h5 { color: var(--navy); text-decoration: underline; }
   text-align: center;
 }
 .shelf-group + .shelf-group { margin-top: 72px; }
+
+/* "Recommend something to me" box, under the bookshelf */
+.recommend-box {
+  max-width: 640px;
+  margin: 72px auto 0;
+  padding: 40px 24px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-align: center;
+}
+.recommend-box h3 { font-size: 1.6rem; margin-bottom: 0.5rem; }
+.recommend-box p { margin-bottom: 1.5rem; }
+.recommend-box .recommend-email { margin: 1rem 0 0; font-size: 0.92rem; }
+@media (min-width: 820px) {
+  .recommend-box { padding: 48px; }
+}
 .shelf + .shelf { margin-top: 48px; }
 .shelf-group-title {
   font-size: 1.6rem;

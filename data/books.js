@@ -91,6 +91,16 @@ const BOOKS = [
     cover: ""
   },
   {
+    title: "Shoe Dog",
+    author: "Phil Knight",
+    genre: "Business & entrepreneurship",
+    reading: false,
+    recommended: true,
+    why: "",
+    isbn: "9781501135910",
+    cover: ""
+  },
+  {
     title: "Where Is My Flying Car?",
     author: "J. Storrs Hall",
     genre: "Technology & the future",

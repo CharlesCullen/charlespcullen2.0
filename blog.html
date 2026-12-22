@@ -130,6 +130,18 @@
         <div class="shelves" id="book-list">
           <!-- The website fills this in. -->
         </div>
+
+        <!-- RECOMMEND SOMETHING TO ME
+             Stays hidden until RECOMMEND_EMAIL is filled in, in data/site.js.
+             The button then opens an email to that address, with a short
+             form already typed in for the sender to fill out. -->
+        <div class="recommend-box" id="recommend-box" hidden>
+          <p class="eyebrow">Your turn</p>
+          <h3>Recommend something to me</h3>
+          <p>Come across a book, essay or video you think I'd like? Send it my way.</p>
+          <a class="button button--navy" href="#" data-recommend-contact>Send me a recommendation</a>
+          <p class="recommend-email" data-recommend-email hidden></p>
+        </div>
       </div>
     </section>
 

@@ -575,6 +575,35 @@
   addLinkGroup("Reading I recommend", typeof RECOMMENDED_READING !== "undefined" ? RECOMMENDED_READING : []);
   addLinkGroup("Videos I recommend", typeof RECOMMENDED_VIDEOS !== "undefined" ? RECOMMENDED_VIDEOS : []);
 
+  /* ---------- "Recommend something to me" box (from data/site.js) ----------
+     Hidden while RECOMMEND_EMAIL is "". The email opens with a short
+     form already typed in, so people know what to send. */
+
+  var recommendEmail = typeof RECOMMEND_EMAIL !== "undefined" ? String(RECOMMEND_EMAIL).trim() : "";
+  var recommendBox = document.getElementById("recommend-box");
+  if (recommendEmail && recommendBox) {
+    var recommendBody =
+      "Is it a book, essay or video?\n\n" +
+      "Title:\n\n" +
+      "By:\n\n" +
+      "Link (if there is one):\n\n" +
+      "Why you think I'd like it:\n\n" +
+      "Your name:\n";
+    recommendBox.querySelectorAll("[data-recommend-contact]").forEach(function (button) {
+      button.href = "mailto:" + recommendEmail +
+        "?subject=" + encodeURIComponent("A recommendation for you") +
+        "&body=" + encodeURIComponent(recommendBody);
+    });
+    recommendBox.querySelectorAll("[data-recommend-email]").forEach(function (line) {
+      line.textContent = "Or write to me at ";
+      var link = el("a", "", recommendEmail);
+      link.href = "mailto:" + recommendEmail;
+      line.appendChild(link);
+      line.hidden = false;
+    });
+    recommendBox.hidden = false;
+  }
+
   /* ---------- Partner email (from data/site.js) ----------
      While PARTNER_EMAIL is "", the buttons keep their LinkedIn link. */
 
