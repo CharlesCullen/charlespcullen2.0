@@ -493,14 +493,14 @@
   /* ---------- Media page: photo gallery (from data/gallery.js) ----------
      One big photo at a time. Swipe on a phone; arrows or the arrow keys on
      a computer. It loops endlessly: after the last photo comes the first.
-     After 10 seconds with no mouse, key or touch activity, it moves on to
+     After 5 seconds with no mouse, key or touch activity, it moves on to
      the next photo by itself (not if the visitor has asked their device
      for less motion). The place and photographer show in the bottom-left
      corner while the mouse is over the photo. */
 
   var galleryTrack = document.getElementById("gallery-track");
   var galleryPhotos = typeof GALLERY !== "undefined" ? GALLERY : [];
-  var GALLERY_WAIT = 10000;   // 10 seconds, in thousandths of a second
+  var GALLERY_WAIT = 5000;   // 5 seconds, in thousandths of a second
 
   if (galleryTrack && !galleryPhotos.length) {
     document.getElementById("gallery").hidden = true;
@@ -590,7 +590,7 @@
       // Keep the same photo in view if the window changes size.
       window.addEventListener("resize", function () { galleryJump(galleryPos); });
 
-      // Move on by itself after 10 seconds with no activity, but only while
+      // Move on by itself after 5 seconds with no activity, but only while
       // the gallery is on screen and the browser tab is open.
       var galleryOnScreen = true;
       if ("IntersectionObserver" in window) {

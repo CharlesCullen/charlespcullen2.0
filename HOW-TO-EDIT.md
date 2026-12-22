@@ -176,8 +176,8 @@ home page logos and the full cards on the Partners page:
   the top of the file. Use photos from the library in `images/photos`. Each photo can have a place and a
   photographer: they appear in the bottom-left corner when the mouse is over the photo. Leave
   either one as `""` to hide it. The gallery loops endlessly and moves on by itself after
-  10 seconds with no activity. To change the wait, change `GALLERY_WAIT` near the gallery part
-  of `js/main.js` (10000 means 10 seconds).
+  5 seconds with no activity. To change the wait, change `GALLERY_WAIT` near the gallery part
+  of `js/main.js` (5000 means 5 seconds).
 - **Press articles ("Featured in"):** add them to `data/press.js`. The steps are at the top of
   the file. They're shown newest first. While the list is empty, the page points to your LinkedIn.
 - **Videos:** add YouTube or Instagram links to `data/videos.js`. While the list is empty, the page

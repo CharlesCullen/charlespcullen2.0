@@ -3,7 +3,7 @@
   ==========================
   Large photos that people swipe (on a phone) or click through with the
   arrows (on a computer). It loops endlessly, and moves on by itself after
-  10 seconds with no activity. The place and the photographer's name show
+  5 seconds with no activity. The place and the photographer's name show
   in the bottom-left corner when the mouse is over a photo (or for a few
   seconds after a tap on a phone). The gallery is hidden while the list is empty.
 
