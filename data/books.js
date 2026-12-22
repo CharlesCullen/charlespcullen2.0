@@ -160,4 +160,14 @@ const BOOKS = [
     isbn: "9780062976581",
     cover: ""
   },
+  {
+    title: "Only Dull People Are Brilliant at Breakfast",
+    author: "Oscar Wilde",
+    genre: "Philosophy & life",
+    reading: false,
+    recommended: true,
+    why: "",
+    isbn: "9780241251805",
+    cover: ""
+  },
 ];
