@@ -659,11 +659,11 @@ svg {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  /* Which part of the photo stays in view when it's trimmed to fit:
-     "left" keeps the far left side. Use "center" or "right" to change it. */
-  object-position: left center;
   border-radius: var(--radius);
 }
+/* Home page only: which part of the photo stays in view when it's trimmed
+   to fit. "left" keeps the far left side. Use "center" or "right" to change it. */
+.intro-photo--left { object-position: left center; }
 .intro-text a:not(.text-link) { color: var(--navy); }
 
 @media (min-width: 820px) {
