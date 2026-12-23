@@ -501,10 +501,10 @@
   var galleryTrack = document.getElementById("gallery-track");
   var galleryPhotos = typeof GALLERY !== "undefined" ? GALLERY : [];
   var GALLERY_WAIT = 5000;   // 5 seconds, in thousandths of a second
-  // How far a photo may zoom in to fill the screen. 1.2 means at most 20%
+  // How far a photo may zoom in to fill the screen. 1.1 means at most 10%
   // bigger than the size that shows the whole photo. Higher = fills more
   // of the screen but crops more; 1 = never crop (dark space around it).
-  var GALLERY_MAX_ZOOM = 1.2;
+  var GALLERY_MAX_ZOOM = 1.1;
 
   // Size one photo: as close to filling its slide as the zoom limit allows.
   function galleryFit(img) {

@@ -36,110 +36,8 @@ const GALLERY = [
     credit: "Martina Orsini / We Are Foiling Media"
   },
   {
-    src: "images/photos/2026/spain/2026-spain-02.jpg",
-    alt: "Me foiling my Moth past a hillside town, the Gill Opticians logo on my sail",
-    location: "",
-    credit: "Laura Carrau / CN L'Escala"
-  },
-  {
-    src: "images/photos/2025/italy/2025-italy-02.jpg",
-    alt: "Me rounding a yellow turning mark in a burst of spray",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-03.jpg",
-    alt: "Me foiling my Moth in a strong breeze, other Moths and the shore behind me",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-02.jpg",
-    alt: "A fleet of Moths foiling together near the shore",
-    location: "",
-    credit: ""
-  },
-  {
     src: "images/photos/2026/australia/2026-australia-13.jpg",
     alt: "Me flying my Moth at speed, the city a blur behind me",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-06.jpg",
-    alt: "Me foiling my Moth in the late-afternoon light",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-07.jpg",
-    alt: "Two Moths foiling side by side in a burst of spray, the Gill Opticians logo on my sail",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-08.jpg",
-    alt: "A close-up of my Moth's hull and foils in the golden light, water spraying off the foils",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-09.jpg",
-    alt: "Me leaning out from my Moth, sail sparkling with spray",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-10.jpg",
-    alt: "Me hiking hard on my Moth in choppy water",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-11.jpg",
-    alt: "Me foiling my Moth upwind, trees on the shore behind me",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-12.jpg",
-    alt: "Me foiling my Moth, IRL 5170 on the sail, houses on the hill behind me",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-01.jpg",
-    alt: "A fleet of Moths foiling in front of houses on the shore",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-04.jpg",
-    alt: "Two Moths foiling side by side",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-05.jpg",
-    alt: "Me in a white cap, writing notes in the boat park",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/italy/2026-italy-01.jpg",
-    alt: "Me foiling my Moth below huge rocky cliffs",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/spain/2026-spain-01.jpg",
-    alt: "Me climbing onto the centreboard to right my capsized Moth",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/spain/2026-spain-03.jpg",
-    alt: "Me working on my Moth sail at the dock",
     location: "",
     credit: ""
   },
@@ -150,38 +48,14 @@ const GALLERY = [
     credit: ""
   },
   {
-    src: "images/photos/pre-2025/pre-2025-22.jpg",
-    alt: "A WASZP with an Irish flag on the sail foiling past a lighthouse",
+    src: "images/photos/2026/spain/2026-spain-02.jpg",
+    alt: "Me foiling my Moth past a hillside town, the Gill Opticians logo on my sail",
     location: "",
-    credit: ""
+    credit: "Laura Carrau / CN L'Escala"
   },
   {
-    src: "images/photos/pre-2025/pre-2025-06.jpg",
-    alt: "Me foiling a WASZP through spray",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/pre-2025/pre-2025-07.jpg",
-    alt: "A close-up of a WASZP sailor in a red cap, foiling fast",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/pre-2025/pre-2025-13.jpg",
-    alt: "A fleet of WASZPs foiling below steep cliffs",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/pre-2025/pre-2025-19.jpg",
-    alt: "A fleet of black-sailed keelboats racing below rocky cliffs",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/pre-2025/pre-2025-20.jpg",
-    alt: "Keelboats racing under big white spinnakers, spray in front",
+    src: "images/photos/2026/australia/2026-australia-07.jpg",
+    alt: "Two Moths foiling side by side in a burst of spray, the Gill Opticians logo on my sail",
     location: "",
     credit: ""
   },
@@ -192,8 +66,134 @@ const GALLERY = [
     credit: ""
   },
   {
+    src: "images/photos/2025/italy/2025-italy-02.jpg",
+    alt: "Me rounding a yellow turning mark in a burst of spray",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/australia/2026-australia-10.jpg",
+    alt: "Me hiking hard on my Moth in choppy water",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/pre-2025/pre-2025-22.jpg",
+    alt: "A WASZP with an Irish flag on the sail foiling past a lighthouse",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/italy/2026-italy-01.jpg",
+    alt: "Me foiling my Moth below huge rocky cliffs",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/australia/2026-australia-03.jpg",
+    alt: "Me foiling my Moth in a strong breeze, other Moths and the shore behind me",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/pre-2025/pre-2025-07.jpg",
+    alt: "A close-up of a WASZP sailor in a red cap, foiling fast",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/australia/2026-australia-08.jpg",
+    alt: "A close-up of my Moth's hull and foils in the golden light, water spraying off the foils",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/spain/2026-spain-01.jpg",
+    alt: "Me climbing onto the centreboard to right my capsized Moth",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/pre-2025/pre-2025-13.jpg",
+    alt: "A fleet of WASZPs foiling below steep cliffs",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/australia/2026-australia-02.jpg",
+    alt: "A fleet of Moths foiling together near the shore",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/australia/2026-australia-12.jpg",
+    alt: "Me foiling my Moth, IRL 5170 on the sail, houses on the hill behind me",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/pre-2025/pre-2025-20.jpg",
+    alt: "Keelboats racing under big white spinnakers, spray in front",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/australia/2026-australia-05.jpg",
+    alt: "Me in a white cap, writing notes in the boat park",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/australia/2026-australia-09.jpg",
+    alt: "Me leaning out from my Moth, sail sparkling with spray",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/pre-2025/pre-2025-06.jpg",
+    alt: "Me foiling a WASZP through spray",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/australia/2026-australia-04.jpg",
+    alt: "Two Moths foiling side by side",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/spain/2026-spain-03.jpg",
+    alt: "Me working on my Moth sail at the dock",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/pre-2025/pre-2025-19.jpg",
+    alt: "A fleet of black-sailed keelboats racing below rocky cliffs",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/australia/2026-australia-06.jpg",
+    alt: "Me foiling my Moth in the late-afternoon light",
+    location: "",
+    credit: ""
+  },
+  {
     src: "images/photos/pre-2025/pre-2025-17.jpg",
     alt: "A big team photo, everyone cheering with a trophy",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/australia/2026-australia-11.jpg",
+    alt: "Me foiling my Moth upwind, trees on the shore behind me",
+    location: "",
+    credit: ""
+  },
+  {
+    src: "images/photos/2026/australia/2026-australia-01.jpg",
+    alt: "A fleet of Moths foiling in front of houses on the shore",
     location: "",
     credit: ""
   },
