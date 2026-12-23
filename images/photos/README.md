@@ -12,15 +12,15 @@ photos/
     ireland/
     italy/
   pre-2025/     <- older photos, not split by country
-  unsorted/     <- photos still waiting to be sorted
+  other/        <- photos that aren't sailing, or don't fit a year and country
 ```
 
-## Sorting the photos in `unsorted`
+## Sorting new photos
 
-1. Open a photo in `unsorted` to see what it is.
+1. Open the photo to see what it is.
 2. Drag it into the right year and country folder.
 3. If a year or country folder doesn't exist yet, make it (see the naming rules below).
-4. If you don't know the year, leave it in `unsorted`.
+4. If it isn't sailing, or you don't know the year, put it in `other`.
 
 Then give it the next number in that folder (see the naming rules below).
 
@@ -33,6 +33,7 @@ Then give it the next number in that folder (see the naming rules below).
 - **Countries** are written in English: `spain`, `italy`, `australia`, `ireland`.
 - **Photos** are named `year-country-number.jpg`, e.g. `2026-spain-03.jpg`.
   Photos in `pre-2025` are named `pre-2025-number.jpg`, e.g. `pre-2025-04.jpg`.
+  Photos in `other` are named `other-number.jpg`, e.g. `other-03.jpg`.
   Use two digits for the number (`01`, `02` ... `10`), so they stay in order.
 
 ## Adding a new photo
