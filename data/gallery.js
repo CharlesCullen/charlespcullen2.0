@@ -180,12 +180,6 @@ const GALLERY = [
     credit: ""
   },
   {
-    src: "images/photos/pre-2025/pre-2025-17.jpg",
-    alt: "A big team photo, everyone cheering with a trophy",
-    location: "",
-    credit: ""
-  },
-  {
     src: "images/photos/2026/australia/2026-australia-11.jpg",
     alt: "Me foiling my Moth upwind, trees on the shore behind me",
     location: "",

@@ -179,9 +179,9 @@ home page logos and the full cards on the Partners page:
   `GALLERY_SHOW_CAPTIONS = false` to `true` near the top of `data/gallery.js`. The gallery loops endlessly and moves on by itself after
   5 seconds with no activity. To change the wait, change `GALLERY_WAIT` near the gallery part
   of `js/main.js` (5000 means 5 seconds).
-  Photos fill the screen but may only zoom in by 10%, so they're never heavily cropped.
-  To change that, change `GALLERY_MAX_ZOOM` in the same place (1.1 means 10%; 1 means
-  never crop, showing the whole photo with dark space around it).
+  Photos are never zoomed or cropped: each one shows in full, with dark space around it if its shape doesn't match the screen.
+  To let photos zoom in to fill more of the screen, change `GALLERY_MAX_ZOOM` in the same
+  place from 1 to, e.g., 1.1 (zoom in by up to 10%).
 - **Press articles ("Featured in"):** add them to `data/press.js`. The steps are at the top of
   the file. They're shown newest first. While the list is empty, the page points to your LinkedIn.
 - **Videos:** add YouTube or Instagram links to `data/videos.js`. While the list is empty, the page
