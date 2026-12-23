@@ -659,6 +659,9 @@ svg {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
+  /* Which part of the photo stays in view when it's trimmed to fit:
+     "left" keeps the far left side. Use "center" or "right" to change it. */
+  object-position: left center;
   border-radius: var(--radius);
 }
 .intro-text a:not(.text-link) { color: var(--navy); }
