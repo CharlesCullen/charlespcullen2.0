@@ -501,6 +501,23 @@
   var galleryTrack = document.getElementById("gallery-track");
   var galleryPhotos = typeof GALLERY !== "undefined" ? GALLERY : [];
   var GALLERY_WAIT = 5000;   // 5 seconds, in thousandths of a second
+  // How far a photo may zoom in to fill the screen. 1.2 means at most 20%
+  // bigger than the size that shows the whole photo. Higher = fills more
+  // of the screen but crops more; 1 = never crop (dark space around it).
+  var GALLERY_MAX_ZOOM = 1.2;
+
+  // Size one photo: as close to filling its slide as the zoom limit allows.
+  function galleryFit(img) {
+    var box = img.parentNode;
+    var W = box.clientWidth, H = box.clientHeight;
+    var w = img.naturalWidth, h = img.naturalHeight;
+    if (!W || !H || !w || !h) return;
+    var whole = Math.min(W / w, H / h);    // shows the whole photo
+    var fill = Math.max(W / w, H / h);     // fills the slide completely
+    var scale = Math.min(fill, whole * GALLERY_MAX_ZOOM);
+    img.style.width = Math.round(w * scale) + "px";
+    img.style.height = Math.round(h * scale) + "px";
+  }
 
   if (galleryTrack && !galleryPhotos.length) {
     document.getElementById("gallery").hidden = true;
@@ -516,6 +533,7 @@
       var img = el("img");
       img.src = photo.src;
       if (i > 0 || isCopy) img.loading = "lazy";
+      img.addEventListener("load", function () { galleryFit(img); });
       if (isCopy) {
         // A copy used only to make the loop seamless: hidden from screen readers.
         slide.setAttribute("aria-hidden", "true");
@@ -589,7 +607,12 @@
         gallerySettleTimer = setTimeout(gallerySettle, 150);
       }, { passive: true });
       // Keep the same photo in view if the window changes size.
-      window.addEventListener("resize", function () { galleryJump(galleryPos); });
+      window.addEventListener("resize", function () {
+        Array.prototype.forEach.call(galleryTrack.querySelectorAll("img"), function (im) {
+          if (im.complete) galleryFit(im);
+        });
+        galleryJump(galleryPos);
+      });
 
       // Move on by itself after 5 seconds with no activity, but only while
       // the gallery is on screen and the browser tab is open.

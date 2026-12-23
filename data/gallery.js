@@ -144,12 +144,6 @@ const GALLERY = [
     credit: ""
   },
   {
-    src: "images/photos/2025/ireland/2025-ireland-01.jpg",
-    alt: "Me in my graduation cap and gown in front of the Campanile at Trinity College Dublin",
-    location: "",
-    credit: ""
-  },
-  {
     src: "images/photos/pre-2025/pre-2025-18.jpg",
     alt: "Me foiling my WASZP across sparkling water, my name on the sail",
     location: "",
@@ -162,44 +156,14 @@ const GALLERY = [
     credit: ""
   },
   {
-    src: "images/photos/pre-2025/pre-2025-08.jpg",
-    alt: "A WASZP with an Irish flag on the sail foiling past the city",
-    location: "",
-    credit: ""
-  },
-  {
     src: "images/photos/pre-2025/pre-2025-06.jpg",
     alt: "Me foiling a WASZP through spray",
     location: "",
     credit: ""
   },
   {
-    src: "images/photos/pre-2025/pre-2025-15.jpg",
-    alt: "A WASZP sailor in a red cap foiling past a red turning mark",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/pre-2025/pre-2025-11.jpg",
-    alt: "A WASZP sailor in a red cap foiling low over choppy water",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/pre-2025/pre-2025-14.jpg",
-    alt: "A WASZP sailor in a red cap foiling over dark blue water",
-    location: "",
-    credit: ""
-  },
-  {
     src: "images/photos/pre-2025/pre-2025-07.jpg",
     alt: "A close-up of a WASZP sailor in a red cap, foiling fast",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/pre-2025/pre-2025-10.jpg",
-    alt: "A pack of WASZPs foiling close together",
     location: "",
     credit: ""
   },
@@ -228,32 +192,14 @@ const GALLERY = [
     credit: ""
   },
   {
-    src: "images/photos/pre-2025/pre-2025-05.jpg",
-    alt: "Me on the dock in a wetsuit and buoyancy vest, giving two thumbs up",
+    src: "images/photos/pre-2025/pre-2025-17.jpg",
+    alt: "A big team photo, everyone cheering with a trophy",
     location: "",
     credit: ""
   },
   {
-    src: "images/photos/pre-2025/pre-2025-01.jpg",
-    alt: "Me racing a Laser in grey, choppy water",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/pre-2025/pre-2025-03.jpg",
-    alt: "Me in an Ireland team bib at an Optimist regatta, boats behind me",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/pre-2025/pre-2025-02.jpg",
-    alt: "Me racing an Optimist, smiling, in a black hat",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/pre-2025/pre-2025-04.jpg",
-    alt: "Me as a small boy in an orange lifejacket on a boat",
+    src: "images/photos/pre-2025/pre-2025-09.jpg",
+    alt: "Three sailors on the podium with their medals",
     location: "",
     credit: ""
   },
