@@ -709,29 +709,52 @@
     addGenreGroup("Also on my shelf", books.filter(function (b) { return !b.reading && !b.recommended; }));
   }
 
-  /* ---------- Learning page: essays and videos I recommend ----------
-     Simple lists of linked titles, from data/recommended.js. */
+  /* ---------- Learning page: essays, videos and poems I recommend ----------
+     Rows of cards, like the bookshelf, from data/recommended.js. */
 
   var linkLists = document.getElementById("link-lists");
-  function addLinkGroup(heading, list) {
+
+  // Finds the video's ID in a YouTube link, so the card can show its picture.
+  function youTubeId(url) {
+    var m = String(url || "").match(/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/)([\w-]{11})/);
+    return m ? m[1] : "";
+  }
+
+  function pickCard(item, kind) {
+    var card = el(item.url ? "a" : "article", "pick pick--" + kind);
+    if (item.url) card.href = item.url;
+    var top = el("div", "pick-top");
+    var id = kind === "video" ? youTubeId(item.url) : "";
+    if (id) {
+      var img = el("img", "pick-thumb");
+      img.src = "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg";
+      img.alt = "";
+      img.loading = "lazy";
+      top.appendChild(img);
+    }
+    top.appendChild(el("span", "pick-badge", kind === "video" ? "▶" : kind === "poem" ? "❝" : "¶"));
+    card.appendChild(top);
+    var body = el("div", "pick-body");
+    body.appendChild(el("h4", "pick-title", item.title));
+    if (item.by) body.appendChild(el("p", "pick-by", item.by));
+    if (item.why) body.appendChild(el("p", "pick-why", item.why));
+    card.appendChild(body);
+    return card;
+  }
+
+  function addLinkGroup(heading, kind, list) {
     if (!linkLists || !list.length) return;
     document.getElementById("essays-videos").hidden = false;
     var group = el("div", "shelf-group");
     group.appendChild(el("h3", "shelf-group-title", heading));
-    var rows = el("div", "post-list");
-    list.forEach(function (item) {
-      var link = el("a", "post");
-      link.href = item.url;
-      link.appendChild(el("span", "post-title", item.title));
-      if (item.by) link.appendChild(el("span", "post-date", item.by));
-      if (item.why) link.appendChild(el("span", "post-why", item.why));
-      rows.appendChild(link);
-    });
-    group.appendChild(rows);
+    var row = el("div", "picks");
+    list.forEach(function (item) { row.appendChild(pickCard(item, kind)); });
+    group.appendChild(row);
     linkLists.appendChild(group);
   }
-  addLinkGroup("Essays & articles", typeof RECOMMENDED_READING !== "undefined" ? RECOMMENDED_READING : []);
-  addLinkGroup("Videos", typeof RECOMMENDED_VIDEOS !== "undefined" ? RECOMMENDED_VIDEOS : []);
+  addLinkGroup("Essays & articles", "essay", typeof RECOMMENDED_READING !== "undefined" ? RECOMMENDED_READING : []);
+  addLinkGroup("Videos", "video", typeof RECOMMENDED_VIDEOS !== "undefined" ? RECOMMENDED_VIDEOS : []);
+  addLinkGroup("Poems", "poem", typeof RECOMMENDED_POEMS !== "undefined" ? RECOMMENDED_POEMS : []);
 
   /* ---------- Learning page: "Recommend something to me" (from data/site.js) ----------
      While RECOMMEND_EMAIL is "", the button keeps its LinkedIn link.
