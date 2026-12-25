@@ -213,7 +213,7 @@ to `writing.html`, so leave it in place.
   and write its file name in `cover`. If a cover comes out wrong, try the ISBN of another edition.
 - **Essays, videos and poems:** add them to `data/recommended.js`. They show under the books
   as cards, one row each for essays, videos and poems. A YouTube video shows its own picture.
-  Each list stays hidden while it's empty, and so does the whole section until one has something in it.
+  While a list is empty, it shows "Coming soon."
 - **Recommend something to me:** the button goes to your LinkedIn, so people can send you
   a note there. If you later add an email address to `RECOMMEND_EMAIL` in `data/site.js`,
   it switches to email by itself (see "Site settings" below).

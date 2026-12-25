@@ -743,10 +743,16 @@
   }
 
   function addLinkGroup(heading, kind, list) {
-    if (!linkLists || !list.length) return;
+    if (!linkLists) return;
     document.getElementById("essays-videos").hidden = false;
     var group = el("div", "shelf-group");
     group.appendChild(el("h3", "shelf-group-title", heading));
+    // While a list is empty, it shows a short "coming soon" note instead.
+    if (!list.length) {
+      group.appendChild(el("p", "picks-empty", "Coming soon."));
+      linkLists.appendChild(group);
+      return;
+    }
     var row = el("div", "picks");
     list.forEach(function (item) { row.appendChild(pickCard(item, kind)); });
     group.appendChild(row);

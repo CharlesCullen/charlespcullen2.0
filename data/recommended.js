@@ -2,8 +2,7 @@
   ESSAYS, VIDEOS AND POEMS I RECOMMEND (Learning page)
   ====================================================
   These show under my books as rows of cards: "Essays & articles",
-  "Videos" and "Poems". Each list stays hidden while it's empty, and the
-  whole section stays hidden until at least one list has something in it.
+  "Videos" and "Poems". While a list is empty, it shows "Coming soon."
 
   How to add one: copy the example block (from { to },), paste it inside
   the right list between [ and ], remove the // at the start of each line,
