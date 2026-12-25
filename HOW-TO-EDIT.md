@@ -65,7 +65,7 @@ Each photo is saved **once**, and a page can use the same photo in several place
 | Home | Big photo at the top | `2025/italy/2025-italy-02.jpg` |
 | Home | Next to the introduction | `pre-2025/pre-2025-05.jpg` |
 | Home and Media | The six Instagram squares (only shown until the live feed loads) | `2025-italy-01`, `2026-spain-01`, `2026-spain-02`, `2026-spain-03`, `2026-australia-02`, `pre-2025-06` |
-| About | Top photo | `2026/australia/2026-australia-03.jpg` |
+| About | Top photo | `2026/australia/2026-australia-09.jpg` |
 | About | "How I got here" | `2026/australia/2026-australia-05.jpg` |
 | About | Timeline: first time on the water | `pre-2025/pre-2025-04.jpg` |
 | About | Timeline: Optimist trials | `pre-2025/pre-2025-02.jpg` |
