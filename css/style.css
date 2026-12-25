@@ -349,6 +349,11 @@ svg {
   color: rgba(255, 255, 255, 0.92);
 }
 /* Extra space when there's no bio line between the name and the buttons */
+/* Home page name: always on one line. It shrinks on narrow screens to fit. */
+.hero-title--name {
+  white-space: nowrap;
+  font-size: min(6.5rem, calc((100vw - 48px) / 9.6));
+}
 .hero-title + .hero-buttons { margin-top: 1.75rem; }
 .hero-buttons {
   display: flex;
