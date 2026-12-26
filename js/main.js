@@ -753,6 +753,21 @@
       linkLists.appendChild(group);
       return;
     }
+    // Poems and essays are a simple list; videos are cards with their picture.
+    if (kind !== "video") {
+      var rows = el("div", "post-list pick-list");
+      list.forEach(function (item) {
+        var line = el(item.url ? "a" : "div", "post");
+        if (item.url) line.href = item.url;
+        line.appendChild(el("span", "post-title", item.title));
+        if (item.by) line.appendChild(el("span", "post-date", item.by));
+        if (item.why) line.appendChild(el("span", "post-why", item.why));
+        rows.appendChild(line);
+      });
+      group.appendChild(rows);
+      linkLists.appendChild(group);
+      return;
+    }
     var row = el("div", "picks");
     list.forEach(function (item) { row.appendChild(pickCard(item, kind)); });
     group.appendChild(row);

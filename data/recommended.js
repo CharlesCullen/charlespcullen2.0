@@ -1,8 +1,8 @@
 /*
   ESSAYS, VIDEOS AND POEMS I RECOMMEND (Learning page)
   ====================================================
-  These show under my books as rows of cards: "Poems", then
-  "Essays & articles", then "Videos". While a list is empty, it shows "Coming soon."
+  These show under my books: "Poems", then "Essays & articles"
+  (both as simple lists), then "Videos" (as cards with the video's picture). While a list is empty, it shows "Coming soon."
 
   How to add one: copy the example block (from { to },), paste it inside
   the right list between [ and ], remove the // at the start of each line,

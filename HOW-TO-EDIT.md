@@ -211,8 +211,8 @@ to `writing.html`, so leave it in place.
   If you give a book its ISBN (the number above the barcode), the cover appears by itself,
   and clicking the book opens its Goodreads page. Or put your own cover photo in `images/books`
   and write its file name in `cover`. If a cover comes out wrong, try the ISBN of another edition.
-- **Essays, videos and poems:** add them to `data/recommended.js`. They show under the books
-  as cards, one row each for essays, videos and poems. A YouTube video shows its own picture.
+- **Essays, videos and poems:** add them to `data/recommended.js`. They show under the books:
+  poems first, then essays (both as simple lists), then videos as cards. A YouTube video shows its own picture.
   While a list is empty, it shows "Coming soon."
 - **Recommend something to me:** the button goes to your LinkedIn, so people can send you
   a note there. If you later add an email address to `RECOMMEND_EMAIL` in `data/site.js`,
