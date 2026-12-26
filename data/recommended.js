@@ -49,7 +49,7 @@ const RECOMMENDED_POEMS = [
     title: "The Man in the Arena",
     by: "Theodore Roosevelt",
     why: "",
-    url: "https://en.wikisource.org/wiki/Citizenship_in_a_Republic"
+    url: "https://en.wikisource.org/wiki/Citizenship_in_a_Republic#:~:text=It%20is%20not%20the%20critic%20who%20counts,who%20neither%20know%20victory%20nor%20defeat"
   },
   {
     title: "Invictus",
