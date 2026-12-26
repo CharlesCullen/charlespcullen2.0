@@ -709,7 +709,7 @@
     addGenreGroup("Also on my shelf", books.filter(function (b) { return !b.reading && !b.recommended; }));
   }
 
-  /* ---------- Learning page: essays, videos and poems I recommend ----------
+  /* ---------- Learning page: poems, essays and videos I recommend ----------
      Rows of cards, like the bookshelf, from data/recommended.js. */
 
   var linkLists = document.getElementById("link-lists");
@@ -758,9 +758,9 @@
     group.appendChild(row);
     linkLists.appendChild(group);
   }
+  addLinkGroup("Poems", "poem", typeof RECOMMENDED_POEMS !== "undefined" ? RECOMMENDED_POEMS : []);
   addLinkGroup("Essays & articles", "essay", typeof RECOMMENDED_READING !== "undefined" ? RECOMMENDED_READING : []);
   addLinkGroup("Videos", "video", typeof RECOMMENDED_VIDEOS !== "undefined" ? RECOMMENDED_VIDEOS : []);
-  addLinkGroup("Poems", "poem", typeof RECOMMENDED_POEMS !== "undefined" ? RECOMMENDED_POEMS : []);
 
   /* ---------- Learning page: "Recommend something to me" (from data/site.js) ----------
      While RECOMMEND_EMAIL is "", the button keeps its LinkedIn link.

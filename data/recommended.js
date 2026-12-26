@@ -1,8 +1,8 @@
 /*
   ESSAYS, VIDEOS AND POEMS I RECOMMEND (Learning page)
   ====================================================
-  These show under my books as rows of cards: "Essays & articles",
-  "Videos" and "Poems". While a list is empty, it shows "Coming soon."
+  These show under my books as rows of cards: "Poems", then
+  "Essays & articles", then "Videos". While a list is empty, it shows "Coming soon."
 
   How to add one: copy the example block (from { to },), paste it inside
   the right list between [ and ], remove the // at the start of each line,
@@ -39,6 +39,48 @@ const RECOMMENDED_VIDEOS = [
 
 // Poems...
 const RECOMMENDED_POEMS = [
+  {
+    title: "If—",
+    by: "Rudyard Kipling",
+    why: "",
+    url: "https://poets.org/poem/if"
+  },
+  {
+    title: "The Man in the Arena",
+    by: "Theodore Roosevelt",
+    why: "",
+    url: "https://en.wikisource.org/wiki/Citizenship_in_a_Republic"
+  },
+  {
+    title: "Invictus",
+    by: "William Ernest Henley",
+    why: "",
+    url: "https://poets.org/poem/invictus"
+  },
+  {
+    title: "The Road Not Taken",
+    by: "Robert Frost",
+    why: "",
+    url: "https://poets.org/poem/road-not-taken"
+  },
+  {
+    title: "When You Are Old",
+    by: "W. B. Yeats",
+    why: "",
+    url: "https://poets.org/poem/when-you-are-old"
+  },
+  {
+    title: "Do not go gentle into that good night",
+    by: "Dylan Thomas",
+    why: "",
+    url: "https://poets.org/poem/do-not-go-gentle-good-night"
+  },
+  {
+    title: "Base Details",
+    by: "Siegfried Sassoon",
+    why: "",
+    url: "https://en.wikisource.org/wiki/Base_Details"
+  },
   // {
   //   title: "Poem title",
   //   by: "Poet",
