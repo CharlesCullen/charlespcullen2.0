@@ -3,3 +3,7 @@ design-reference/
 
 # Hidden files that macOS creates in every folder
 .DS_Store
+
+# My private notes: kept on my Mac, not on GitHub or the live site
+HOW-TO-EDIT.md
+CLAUDE.md
