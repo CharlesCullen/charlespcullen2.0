@@ -30,6 +30,12 @@ const GALLERY_SHOW_CAPTIONS = false;
 
 const GALLERY = [
   {
+    src: "images/photos/2026/australia/2026-australia-02.jpg",
+    alt: "A fleet of Moths foiling together near the shore",
+    location: "",
+    credit: ""
+  },
+  {
     src: "images/photos/2025/italy/2025-italy-01.jpg",
     alt: "Me foiling my Moth fast over blue water",
     location: "",
@@ -116,12 +122,6 @@ const GALLERY = [
   {
     src: "images/photos/pre-2025/pre-2025-13.jpg",
     alt: "A fleet of WASZPs foiling below steep cliffs",
-    location: "",
-    credit: ""
-  },
-  {
-    src: "images/photos/2026/australia/2026-australia-02.jpg",
-    alt: "A fleet of Moths foiling together near the shore",
     location: "",
     credit: ""
   },
