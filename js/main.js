@@ -5,6 +5,7 @@
   - turns the header solid when you scroll and opens the phone menu
   - fills in the next event, the season calendar and the results from data/events.js
   - fills in the partner cards from data/partners.js
+  - swaps the photo when a big word is tapped at the top of the About page
   - builds the photo gallery on the Media page from data/gallery.js
 */
 
@@ -206,6 +207,25 @@
       row.appendChild(left);
       row.appendChild(el("p", "result-place", ev.result ? ev.result : "[TO ADD: result]"));
       resultsList.appendChild(row);
+    });
+  }
+
+  /* ---------- About page: the three big words swap the photo ---------- */
+
+  var sides = document.getElementById("sides");
+  if (sides) {
+    var sideWords = sides.querySelectorAll(".side-word");
+    var sidePhotos = sides.querySelectorAll(".side-photo");
+    sideWords.forEach(function (word) {
+      word.addEventListener("click", function () {
+        var chosen = word.getAttribute("data-side");
+        sideWords.forEach(function (other) {
+          other.setAttribute("aria-pressed", other === word ? "true" : "false");
+        });
+        sidePhotos.forEach(function (photo) {
+          photo.classList.toggle("is-on", photo.getAttribute("data-side") === chosen);
+        });
+      });
     });
   }
 

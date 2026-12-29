@@ -32,7 +32,7 @@
 
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="has-hero">
+<body class="solid-header">
 
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -68,18 +68,42 @@
   <main id="main">
 
     <!-- ================================================================
-         1. TOP PHOTO
-         To swap the photo, change the file name in src="..." and the
-         alt="..." description. You can also change the two lines of text.
+         1. TOP: SAILOR. ENGINEER. ENTREPRENEUR.
+         Tapping a big word shows its photo.
+         - To swap a photo, change the file name in src="..." and the
+           alt="..." description.
+         The word and photo that belong together have the same
+         data-side="..." name. Keep those matching.
          ================================================================ -->
-    <section class="hero hero--page">
-      <img class="hero-photo" src="images/photos/2026/australia/2026-australia-09.jpg"
-           alt="Me leaning out from my Moth, sail sparkling with spray">
-      <div class="hero-shade" aria-hidden="true"></div>
+    <section class="sides" id="sides">
+      <div class="sides-text">
+        <div>
+          <p class="eyebrow">The story so far</p>
+          <h1 class="sides-title">About me</h1>
+        </div>
 
-      <div class="container hero-content">
-        <p class="eyebrow eyebrow--light">The story so far</p>
-        <h1 class="hero-title">About me</h1>
+        <!-- The three big words -->
+        <div class="side-words">
+          <button class="side-word" type="button" data-side="sailor" aria-pressed="true">Sailor.</button>
+          <button class="side-word" type="button" data-side="engineer" aria-pressed="false">Engineer.</button>
+          <button class="side-word" type="button" data-side="entrepreneur" aria-pressed="false">Entrepreneur.</button>
+        </div>
+      </div>
+
+      <!-- One photo for each word -->
+      <div class="side-photos">
+        <div class="side-photo is-on" data-side="sailor">
+          <img src="images/photos/2026/australia/2026-australia-09.jpg"
+               alt="Me leaning out from my Moth, sail sparkling with spray">
+        </div>
+        <div class="side-photo" data-side="engineer">
+          <img class="side-img--left" src="images/photos/2026/spain/2026-spain-03.jpg"
+               alt="Me working on a Moth sail at the dock">
+          <p class="side-credit">Photo: CN L’Escala / Laura Carrau</p>
+        </div>
+        <div class="side-photo side-photo--logo" data-side="entrepreneur">
+          <img src="images/logos/partner-parkturtle.png" alt="ParkTurtle logo">
+        </div>
       </div>
     </section>
 
