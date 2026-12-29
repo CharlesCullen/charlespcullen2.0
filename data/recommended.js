@@ -19,6 +19,18 @@
 
 // Essays, articles, blog posts...
 const RECOMMENDED_READING = [
+  {
+    title: "Advice",
+    by: "Patrick Collison",
+    why: "",
+    url: "https://patrickcollison.com/advice"
+  },
+  {
+    title: "Essays",
+    by: "Paul Graham",
+    why: "",
+    url: "https://www.paulgraham.com/articles.html"
+  },
   // {
   //   title: "Essay title",
   //   by: "Author",
